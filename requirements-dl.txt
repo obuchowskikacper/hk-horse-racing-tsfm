@@ -1,0 +1,9 @@
+# Stages 4-5 (RNN / LSTM / TCN + foundation models). Python 3.11-3.12 recommended.
+# Install on top of requirements.txt. CPU-only PyTorch is enough for everything here:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# (PyTorch >= 2.4 has no builds for Intel Macs -> use a Windows/Linux PC or Google Colab.)
+torch>=2.4
+timesfm[torch]>=3.0          # TimesFM-3   (google/timesfm-3.0-pytorch)
+chronos-forecasting>=2.3     # Chronos-2   (amazon/chronos-2)
+tirex-2>=0.4                 # TiRex-2     (NX-AI/TiRex-2)
+timestral @ git+https://github.com/mistralai/timestral.git   # Timestral (mistralai/Timestral-209M)

@@ -1,0 +1,10 @@
+{
+  "races": 8,
+  "model_winners": 4,
+  "model_top3": 6,
+  "stars_winners_expected": 4.0,
+  "random_winners_expected": 1.07,
+  "mean_winner_p_win": 0.191,
+  "model_spearman": 0.363,
+  "stars_spearman": 0.588
+}

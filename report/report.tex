@@ -1,0 +1,296 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.1cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/figures/}}
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlist{itemsep=1pt,topsep=3pt,parsep=0pt}
+\setlength{\parskip}{3pt}
+\setlength{\textfloatsep}{10pt}
+\definecolor{best}{HTML}{E2F0D9}
+
+\title{\vspace{-1.2cm}\textbf{Predicting Horse Races with Time-Series Foundation Models\\[2pt]\large Machine Learning project report}}
+\author{Kacper Obuchowski, Paweł Ćwikowski\\[2pt]
+\small Faculty of Electronics, Photonics and Microsystems, Wrocław University of Science and Technology\\
+\small Instructor: Dr Mateusz Gabor}
+\date{\small December 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.6cm}
+
+\begin{abstract}
+\noindent In this project we tried to predict the results of horse races in Hong Kong. We treated the career of every horse as a time series and predicted how fast it will run in its next race. We compared four pretrained time-series foundation models (Timestral, TimesFM-3, Chronos-2 and TiRex-2), both used as they are (zero-shot) and after fine-tuning, with simple baselines, XGBoost and three small neural networks that we trained ourselves. The data has 62{,}914 starts from 2020--2026. The best model was a small LSTM with race information: on 750 test races it picked the winner 23.5\% of the time (random guessing: 8.1\%). The foundation models without training were worse than a simple average of past results. Fine-tuning Chronos-2 helped, but it closed only about a quarter of the gap to the LSTM, and training it four times longer did not change anything. The bookmakers' odds were still better than all our models (29.6\% winners). We built an application around the LSTM, and a simpler version of the model picked 4 out of 8 winners at the Wrocław-Partynice racecourse on 11 November 2026.
+\end{abstract}
+
+\section{Introduction}
+Horse racing is a good forecasting problem: every race has a clear result, and there is a very strong benchmark to compare with, the betting odds, which combine the opinions of thousands of bettors and professional tipsters \cite{benter1994}. In the last two years several large \emph{foundation models} for time series appeared. They are pretrained on huge collections of different series and are supposed to forecast new data well without any training \cite{das2024timesfm,ansari2024chronos,auer2025tirex}. So the question of our project was simple: \emph{can such a pretrained model, used as it is or after fine-tuning, predict races better than models that we train only on our own data?}
+
+What we did:
+\begin{itemize}
+\item built a clean database of Hong Kong races and a ``performance index'' that turns race results into one time series per horse,
+\item evaluated 26 models and baselines in exactly the same way,
+\item fine-tuned Chronos-2 in several variants (learning rate, LoRA vs full fine-tuning, amount of data, training length) and wrote fine-tuning code for Timestral and TimesFM-3,
+\item compared our best model with the betting market,
+\item built an application and tested the model live at a Polish race meeting.
+\end{itemize}
+
+\section{Data and how we turned it into time series}
+\textbf{Data.} We used Hong Kong Jockey Club (HKJC) results from 1 January 2020 to 15 July 2026 (the two racecourses Sha Tin and Happy Valley). The data comes from a public dataset on GitHub with an MIT licence; we fixed it to one commit, so everybody gets the same data. From the CSV files we built our own SQLite database with four tables: meetings, races, horses and runs. During cleaning we removed 942 horses that were withdrawn before the start, kept 118 horses that did not finish (with a status but without a time), handled dead heats and fixed one race with a wrong number. In the end we had 543 race days, 5{,}174 races, 62{,}914 starts and 4{,}251 horses, on average 12.2 horses per race.
+
+\textbf{What we predict: the performance index (PI).} A finishing time on its own says little, because it depends on the distance, the track and the ground. So first we computed a ``par'' speed, i.e.\ the typical speed for given conditions, with a linear regression fitted only on the training years:
+\begin{equation}
+v_{ij} = \frac{d_j}{t_{ij}}, \qquad \hat v_j = \beta_{\text{course}(j)} + \gamma_{\text{going}(j)}, \qquad \text{PI}_{ij} = \frac{v_{ij}-\hat v_j}{\sigma_{\text{train}}},
+\end{equation}
+where course means racecourse $\times$ surface $\times$ distance ($R^2=0.73$) and going is the state of the ground. PI $=0$ is an average run and $+1$ means one standard deviation (0.22\,m/s) faster than average. Example: horse K218 ran 1200\,m on turf at Sha Tin in 68.38\,s, which is 17.55\,m/s; the par speed was 17.12\,m/s, so its PI was $+1.96$. The average PI grows with the class of the race (from $-0.52$ in the lowest Griffin races to $+1.03$ in Class~1), so it really measures how good a horse is.
+
+\textbf{Time series.} Every horse is one series, and one time step is one start. The series are short (median 12 starts) and very noisy: two consecutive starts of the same horse have a correlation of only 0.38. For every start we created one forecasting task: the model gets up to 32 previous starts of the horse and has to predict the PI of the next one (58{,}663 tasks, 12.3 previous starts on average). Besides the PI history, the models can use \emph{covariates}, i.e.\ extra information about each race. Some of them are known before the race (distance, surface, racecourse, ground, class, starting gate, weight carried, days since the last start, recent win rate of the jockey and of the trainer). Two are known only after the race (finishing position and early position in the race), so they are used only for past starts. All sequence models and all foundation models get exactly the same data. A horse without any previous start gets the average PI of debutants in its class, so every model is scored on the same horses. Figure~\ref{fig:series} shows four example horses.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.78\linewidth]{eda_05_example_series.png}
+\caption{Four horses as time series: PI of every start (blue) and a smoothed average (orange). Single starts jump a lot, but the level of a horse changes slowly.}
+\label{fig:series}
+\end{figure}
+
+\textbf{Train, validation and test.} We split the data by date, never randomly, so that no model can see the future: training from January 2020 to August 2024 (3{,}627 races), validation on the 2024/25 season (797 races, used only to choose settings and to stop training) and test on the 2025/26 season (750 races, used only once at the end). For every model we report the MAE of the PI forecast and, after sorting the horses in each race by their forecast: \emph{winner hit} (our number one won), \emph{top-3 hit} (our number one finished in the top three), Spearman correlation between our order and the real order, and NDCG@3. To see how much of a difference is just luck, we used bootstrap: we drew the 750 test races with replacement 2{,}000 times \cite{efron1993}. With 750 races, a 20\% hit rate has a standard error of about 1.5 percentage points.
+
+\section{Models}
+\textbf{Baselines.} Last value, mean of the last 3 starts, an exponentially weighted mean of past PIs (EWM, $\alpha=0.3$), the mean of all starts, and a ``random'' baseline that gives every horse the debutant average. The \emph{betting market} (sorting horses by their final odds) is only a reference and is never used as an input.
+
+\textbf{XGBoost} \cite{chen2016xgboost}. A gradient-boosted tree model on a flat table: the last 5 PIs and some summaries of them (\emph{history}), plus the race covariates and jockey/trainer form (\emph{full}). We chose the tree depth and the number of trees on the validation season.
+
+\textbf{RNN, LSTM and a temporal CNN (TCN)} \cite{hochreiter1997lstm,bai2018tcn}. These networks read the previous starts one by one (the PI, a flag for a missing value, a padding flag and, in the \emph{full} variant, the covariates of each past start). The last hidden state (64 units) is joined with the covariates of the upcoming race and goes through a small two-layer MLP, which outputs the PI forecast. The TCN uses four blocks of causal convolutions with dilations 1, 2, 4 and 8, so it sees the last 31 starts. We trained with MSE loss, Adam (learning rate $10^{-3}$, batch 256, gradient clipping 1.0) and early stopping on validation MAE (patience 5). The LSTM with covariates has only 25{,}601 weights and trained in 6.6 minutes on our 2-core CPU.
+
+\textbf{Foundation models without training (zero-shot).} Timestral-209M (Mistral AI), TimesFM-3 (Google, 331M parameters), Chronos-2 (Amazon, 120M) \cite{ansari2025chronos2} and TiRex-2 (NX-AI), with their official packages and weights. In the \emph{history} setting they get only the PI history; in the \emph{full} setting they also get the covariates through each model's own interface (TiRex-2 only in the history setting). The models return a distribution, and we use its median as the forecast. One forecast took 8--13\,ms without covariates and 100--233\,ms with them, because every covariate is an extra input series.
+
+\textbf{Ensembles.} Weighted averages of forecasts (weights in steps of 0.1): LSTM + fine-tuned Chronos-2, LSTM + XGBoost, and all three together. The weights were chosen on the validation season.
+
+\textbf{From forecasts to win probabilities.} For the application and for the comparison with the odds we need probabilities, not just an order. We add random noise to each horse's forecast (normal distribution with the typical error of the model on validation, SD $\approx 0.76$), simulate the race 20{,}000 times and count how often each horse wins.
+
+\section{How we fine-tuned the foundation models}
+We used the same rules as for our own models: the training examples come only from the training seasons, the best variant and the best training step are chosen on the validation season, and the test season is scored once with the same code as for zero-shot.
+
+\textbf{Chronos-2 (done).} Chronos-2 has a built-in \texttt{fit()} function that continues training on new series with the same quantile loss that was used for pretraining. It can update all weights (\emph{full fine-tuning}) or only small extra matrices added to the model (\emph{LoRA}, rank 8 \cite{hu2022lora}). With LoRA the 120 million original weights stay frozen and only about 1\% extra weights are trained, so the saved adapter is just 4.7\,MB instead of a 478\,MB copy of the model. Each of the 2{,}889 training horses was one series of PIs (in the full setting also with its 12 covariates). The validation loss was computed on 1{,}324 horses whose last start was in the validation season, every 60 of the 300 training steps (context 32 starts, horizon 1), and at the end we kept the best step. We tried:
+\begin{enumerate}[label=(\alph*)]
+\item different learning rates for LoRA ($5\cdot10^{-5}$, $2\cdot10^{-4}$, $10^{-3}$) and for full fine-tuning ($10^{-5}$), history only, batch 128,
+\item less data: 10, 25 and 50\% of the training horses, with the learning rate that had the best validation loss ($10^{-3}$),
+\item LoRA versus full fine-tuning with covariates (batch 256),
+\item a longer run: in (c) the validation loss of full fine-tuning was still going down at the last step, so we ran the same setup for up to 2{,}000 steps, with the learning rate slowly going down, a validation check every 200 steps and stopping after three checks without improvement.
+\end{enumerate}
+One 300-step run took 10--29 minutes on our 2-core CPU and the long run took 132 minutes.
+
+\textbf{Timestral and TimesFM-3 (code ready, long runs not done).} These packages have no fine-tuning code, so we wrote our own training loops in PyTorch. For Timestral we did full fine-tuning with a pinball (quantile) loss and random sign flips of the data, because the model does the same at prediction time. For TimesFM-3 we trained only the last two transformer blocks and the output head (34M of 331M weights). Here we had two technical problems: the model's decoder is wrapped in \texttt{no\_grad}, so we had to call it without that wrapper, and the padding produced NaN gradients, which we set to zero. Both loops worked on a small test, but a full run takes 1--3 hours each on our CPU, so we decided to spend the time on the Chronos-2 experiments. \textbf{TiRex-2} has no open fine-tuning (it is a paid feature), so it stays zero-shot only.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{finetune_summary.png}
+\caption{Fine-tuning Chronos-2. Left: every variant beats zero-shot on the test season. Middle: 10\% of the training horses already give most of the improvement. Right: validation loss with covariates; full fine-tuning ends a bit lower than LoRA.}
+\label{fig:ft}
+\end{figure}
+
+\section{Results}
+\begin{table}[t]
+\centering
+\small
+\caption{Test season 2025/26 (750 races). Winner hit and Spearman with 95\% bootstrap intervals for the most important models. Green: best model.}
+\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llcccc}
+\toprule
+Model & Family & MAE $\downarrow$ & Winner hit $\uparrow$ & Top-3 hit $\uparrow$ & Spearman $\uparrow$ \\
+\midrule
+Random (debutant prior) & naive & 0.745 & 8.1\% & 25.6\% & 0.002 \\
+Last value & naive & 0.730 & 13.2\% & 40.3\% & 0.260 \\
+EWM of past PI & naive & 0.607 & 16.5\% [13.9, 19.2] & 40.9\% & 0.318 [0.297, 0.338] \\
+XGBoost, history & classical & 0.587 & 17.2\% & 44.7\% & 0.347 \\
+XGBoost, full & classical & 0.587 & 20.5\% [17.7, 23.5] & 48.3\% & 0.376 [0.357, 0.395] \\
+RNN, full & deep & \textbf{0.563} & 22.9\% & 48.1\% & 0.396 \\
+\rowcolor{best} LSTM, full & deep & 0.567 & \textbf{23.5\%} [20.5, 26.5] & \textbf{48.8\%} & \textbf{0.401} [0.382, 0.419] \\
+TCN, full & deep & 0.571 & 20.9\% & 48.9\% & 0.397 \\
+LSTM, history & deep & 0.576 & 15.7\% & 41.3\% & 0.320 \\
+\midrule
+Timestral, full / history & zero-shot & 0.643 / 0.660 & 14.9 / 13.1\% & 38.7 / 36.0\% & 0.274 / 0.262 \\
+TimesFM-3, full / history & zero-shot & 0.688 / 0.679 & 12.1 / 12.7\% & 35.3 / 34.7\% & 0.246 / 0.264 \\
+Chronos-2, full / history & zero-shot & 0.635 / 0.657 & 13.6 / 14.1\% & 39.9 / 39.7\% & 0.289 / 0.278 \\
+TiRex-2, history & zero-shot & 0.620 & 16.0\% & 40.3\% & 0.270 \\
+Chronos-2 FT, history (LoRA) & fine-tuned & 0.602 & 16.9\% & 41.6\% & 0.314 \\
+Chronos-2 FT, full (full FT) & fine-tuned & 0.597 & 17.2\% [14.5, 19.7] & 41.3\% & 0.317 [0.296, 0.336] \\
+Chronos-2 FT, full, long & fine-tuned & 0.598 & 17.7\% [14.9, 20.4] & 42.3\% & 0.319 [0.299, 0.338] \\
+\midrule
+LSTM + Chronos-2 FT (0.9/0.1) & ensemble & 0.567 & 23.6\% & 50.4\% & 0.401 \\
+LSTM + XGBoost (0.7/0.3) & ensemble & 0.571 & 21.6\% & 49.1\% & 0.403 \\
+\midrule
+\textit{Betting market (odds)} & \textit{reference} & -- & \textit{29.6\% [26.4, 32.9]} & \textit{59.6\%} & \textit{0.504} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Our own trained networks are the best} (Table~\ref{tab:main}). The LSTM with covariates picks the winner in 23.5\% of races, 2.9 times more often than random guessing, and it also orders the whole field best. In the bootstrap it beats XGBoost in 98\% of the resamples for winner hit and in 100\% for Spearman. The covariates help our trained models a lot (LSTM Spearman $+0.08$), but they almost do not help the zero-shot foundation models ($\pm 0.02$), probably because these models do not know what a starting gate or jockey form means.
+
+\textbf{Zero-shot foundation models are worse than simple averages.} All four end up between ``last value'' and the EWM. Their forecasts mostly copy the last start (correlation 0.82--0.90 with it), while for such short and noisy series the best forecast stays close to the usual level of the horse: the LSTM's forecasts correlate 0.97 with the EWM and vary much less (SD 0.36 vs 0.74--0.81). Almost the whole difference comes from horses with a short history (Table~\ref{tab:hist}): for horses with 16 or more previous starts, zero-shot Chronos-2, Timestral and TiRex-2 are as good as EWM and XGBoost.
+
+\begin{table}[t]
+\centering
+\small
+\caption{MAE of the PI forecast by number of previous starts (test season).}
+\label{tab:hist}
+\begin{tabular}{lccc}
+\toprule
+Model & 1--5 starts ($n=2{,}338$) & 6--15 ($n=3{,}117$) & 16+ ($n=3{,}365$) \\
+\midrule
+LSTM, full & \textbf{0.615} & \textbf{0.554} & \textbf{0.547} \\
+XGBoost, full & 0.638 & 0.576 & 0.563 \\
+EWM & 0.719 & 0.575 & 0.560 \\
+Chronos-2 FT, full & 0.708 & 0.567 & \textbf{0.547} \\
+Chronos-2 zero-shot, full & 0.783 & 0.608 & 0.558 \\
+TimesFM-3 zero-shot, full & 0.976 & 0.611 & 0.559 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Fine-tuning helps, but the LSTM is still better} (Figure~\ref{fig:ft}, Table~\ref{tab:ft}). Every Chronos-2 variant is better than zero-shot. With history only, Spearman went up from 0.278 to 0.30--0.32 and MAE went down from 0.657 to 0.593--0.602; with covariates Spearman went from 0.289 to 0.317 and MAE from 0.635 to 0.597. In the bootstrap the fine-tuned models beat zero-shot in 99.6--100\% of the resamples. The exact settings did not matter much: different learning rates and LoRA vs full fine-tuning differ by only about $\pm0.02$ Spearman, which is within the noise. Very little data was enough: 287 horses (10\%) gave most of the improvement. It looks like fine-tuning mostly teaches the model one simple thing, to stay close to the horse's usual level. After fine-tuning Chronos-2 is about as good as the EWM, still worse than XGBoost and the LSTM, and it closes only about a quarter of the gap between zero-shot and the LSTM. For horses with 16+ starts it is as good as the LSTM (0.547).
+
+\textbf{Training longer does not help} (Figure~\ref{fig:ftlong}). In the long run the validation loss was lowest at step 600 (0.0965, compared with 0.0974 after 300 steps) and did not improve in the next three checks, so training stopped at step 1{,}200 and we kept the model from step 600. On the test season it is practically the same model as the 300-step one: $+0.5$ points of winner hit (the 95\% interval of the difference is $[-0.7, +1.9]$, so it is just noise), Spearman $+0.002$, MAE $+0.002$ and the same errors by history length (0.708 / 0.569 / 0.550). The forecasts of the two versions correlate at 0.995. The LSTM is still better in every bootstrap resample ($-5.7$ points of winner hit, $-0.082$ Spearman), and in an ensemble with the LSTM the long version again gets weight 0.1. So Chronos-2 was not under-trained, and the gap to the LSTM does not come from too short training.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{finetune_long.png}
+\caption{Longer full fine-tuning of Chronos-2 with covariates. Left: validation loss of the 300-step run and of the long run (best at step 600, stopped at step 1{,}200). Middle and right: test winner hit and Spearman with 95\% bootstrap intervals.}
+\label{fig:ftlong}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\small
+\caption{All Chronos-2 fine-tuning runs (300 steps unless stated). Validation loss is Chronos' own quantile loss on the validation horses (history and covariate runs have different scales). All metrics on the test season.}
+\label{tab:ft}
+\begin{tabular}{llccccc}
+\toprule
+Setting & Variant & Val.\ loss $\downarrow$ & MAE & Winner hit & Spearman & CPU time \\
+\midrule
+History & zero-shot & -- & 0.657 & 14.1\% & 0.278 & -- \\
+History & LoRA, lr $5\cdot10^{-5}$ & 1.4303 & 0.595 & 17.3\% & 0.303 & 18 min \\
+History & LoRA, lr $2\cdot10^{-4}$ & 1.4189 & 0.593 & 17.3\% & 0.312 & 16 min \\
+History & LoRA, lr $10^{-3}$ (selected) & 1.4144 & 0.602 & 16.9\% & 0.314 & 10 min \\
+History & full FT, lr $10^{-5}$ & 1.4223 & 0.596 & 17.2\% & 0.320 & 13 min \\
+History & LoRA $10^{-3}$, 10\% of horses & 1.4131 & 0.595 & 17.6\% & 0.302 & 10 min \\
+History & LoRA $10^{-3}$, 25\% of horses & 1.4104 & 0.597 & 15.9\% & 0.318 & 10 min \\
+History & LoRA $10^{-3}$, 50\% of horses & 1.4188 & 0.596 & 16.9\% & 0.322 & 12 min \\
+\midrule
+Covariates & zero-shot & -- & 0.635 & 13.6\% & 0.289 & -- \\
+Covariates & LoRA, lr $5\cdot10^{-5}$ & 0.0984 & 0.600 & 16.1\% & 0.303 & 29 min \\
+Covariates & full FT, lr $10^{-5}$ & 0.0974 & 0.597 & 17.2\% & 0.317 & 29 min \\
+Covariates & full FT, long (best step 600) & \textbf{0.0965} & 0.598 & 17.7\% & 0.319 & 132 min \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Combining models does not really help.} For LSTM + fine-tuned Chronos-2 the validation season chose the weights 0.9/0.1, and the test result is the same as for the LSTM alone: the two forecasts are strongly correlated (0.86) and Chronos is less accurate, so it brings almost nothing new. LSTM + XGBoost raises Spearman by 0.002 (not significant) but lowers the winner hit by 1.9 points, and in the three-model ensemble Chronos gets weight 0.
+
+\section{Comparison with the bookmakers}
+From the final odds $o_i$ we computed the market probabilities $p_i = (1/o_i)/\sum_k (1/o_k)$. For example, odds of 4.0 mean $1/4 = 25\%$, but in one race these values add up to about 123\%, because the bookmaker keeps a margin (18.5\% on average in the test season); dividing by the sum removes it. Table~\ref{tab:market} and Figure~\ref{fig:market} compare these probabilities with the ones from our LSTM simulation.
+
+\begin{table}[h]
+\centering
+\small
+\caption{LSTM vs the betting market on the test season. ROI: return of betting 1 unit on the top pick in every race at the final odds, with a 95\% bootstrap interval.}
+\label{tab:market}
+\begin{tabular}{lccccc}
+\toprule
+ & Winner hit & Top-3 hit & Log-loss of winner $\downarrow$ & Brier $\downarrow$ & ROI of flat bet \\
+\midrule
+LSTM (ours) & 23.5\% & 48.8\% & 2.296 & 0.878 & $-13.7\%$ [$-27.2$, $-0.1$] \\
+Market favourite & \textbf{29.6\%} & \textbf{59.6\%} & \textbf{2.025} & \textbf{0.815} & $-17.6\%$ [$-27.3$, $-7.5$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{market_vs_model.png}
+\caption{Left: how often the top pick wins or finishes in the top three. Right: calibration of win probabilities on the test season (bins with at least 30 horses).}
+\label{fig:market}
+\end{figure}
+
+The market is better in every measure. Our top pick is the same horse as the favourite in 47.6\% of races, and then it wins 32.8\% of the time. When we disagree, the favourite wins 26.7\% and our pick only 15.0\%. We also checked whether our model knows something that the market does not. On the validation season we fitted a combination $p_i \propto p_{\text{market},i}^{\,a}\, p_{\text{model},i}^{\,b}$, similar to the models of \cite{bolton1986,benter1994}. The best values were $a=1.1$ and $b=0$, so our model gets weight zero: everything it knows is already in the odds. This makes sense, because bettors also see training gallops, barrier trials and news from the stables, which are not in our data. Betting on our pick loses less money than betting on the favourite, but both lose, and every ``value betting'' rule we tried (bet when our probability is 1--2 times higher than the market's) lost 24--26\%. Our probabilities are well calibrated up to about 20\%, but above that they are too careful (Figure~\ref{fig:market}, right), because the simulation uses the same error for every horse.
+
+\section{The application}
+We built an application around the best model (Figure~\ref{fig:app}). \textbf{How it works:} the user enters the race conditions and the horses (horse, gate, weight, jockey, trainer). The application finds the last 32 starts of every horse in the database, computes the jockey and trainer form up to the race day, runs the LSTM and simulates the race 20{,}000 times to get the chance of winning and of finishing in the top three. \textbf{No PyTorch:} the trained LSTM has only about 26 thousand weights, so we exported them to NumPy and wrote the forward pass ourselves; on 2{,}000 forecasts the biggest difference to PyTorch is $2.4\cdot10^{-7}$. Thanks to this the application also runs on computers where the new PyTorch does not work (for example older Intel Macs). \textbf{Interface:} we used Streamlit, because the whole interface is written in Python and reuses the project code. It has five tabs: \emph{predict a new race}, \emph{replay a past race} (any race from the test season next to its real result), \emph{Partynice 11.11}, \emph{results} (all models, all fine-tuning runs, the market comparison) and \emph{how it works}. There is also a command-line version with the same predictions. \textbf{Packaging:} a PyInstaller script builds a folder with an executable that starts the server and opens the browser, so Python is not needed on the target computer; it has to be built on the same operating system it will run on.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\linewidth]{app_replay_crop.png}
+\caption{The application, tab \emph{replay a past race}: race 1 of 15 July 2026 (test season) predicted by the LSTM, with the chance of winning, the chance of a top-3 finish and the real result. The \emph{Partynice 11.11} tab shows the content of Table~\ref{tab:pl}.}
+\label{fig:app}
+\end{figure}
+
+\section{Live test: Wrocław-Partynice, 11 November 2026}
+One of us went to the last race day of the season at Wrocław-Partynice (8 races: 4 flat, 2 hurdle and 2 steeplechase, 64 horses), and we used it as a test on completely new data from another country. We took the data from the official race programme and the results page: for every horse its finishing positions in 2025 and 2026 (with the type of race: flat, hurdle or steeplechase), weight, days since the last start and the programme experts' rating of 1--5 stars. We checked that the form on the website is identical to the printed programme from before the races, so no information from the race day itself was used.
+
+\textbf{The model for Poland.} Polish results do not have comparable times, so we could not compute the PI. Instead we trained a second LSTM on the Hong Kong data that uses only information available in both countries: for each of the last 16 starts whether the horse won, whether it was in the top three, its position (capped at 10) and whether it finished, plus the number of horses in the race, the weight compared with the other horses (kg), days since the last start and the number of previous starts. The target is the finishing position scaled to $[0,1]$. On the Hong Kong test season this simpler LSTM picks 19.2\% of winners (Spearman 0.370; the full LSTM: 23.5\% and 0.401). We used it without any changes; in jump races it reads the horse's jump-race form if it has at least two jump starts, and flat form in flat races.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Partynice, 11.11.2026 (distances in metres). Our pick with its simulated chance of winning and its finishing position, and the winner with its rank in our model. ``Experts'': horses with the highest star rating in the programme.}
+\label{tab:pl}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{clcllcl}
+\toprule
+Race & Type & Field & Our pick ($P$(win)) & Pos. & Winner (our rank) & Experts' top rated \\
+\midrule
+1 & flat 1400 & 7 & Kontradmirał (30\%) & \textbf{1} & Kontradmirał (1) & Duke Eliott, Kontradmirał \\
+2 & hurdle 3000 & 8 & Kendars Shadow (19\%) & 7 & Lady Beaumec (8) & Miss Lucky, Lady Beaumec \\
+3 & flat 1600 & 5 & Nastrój (28\%) & 3 & Mandragora (4) & Nastrój, Mandragora \\
+4 & hurdle 3400 & 10 & Sigismundus Rex (18\%) & \textbf{1} & Sigismundus Rex (1) & Rontmartre, Sigismundus Rex \\
+5 & flat 1907 & 7 & Alihandro (22\%) & 4 & Sunny Side (3) & Black Flash \\
+6 & steeple 3400 & 6 & Jurorka (33\%) & \textbf{1} & Jurorka (1) & Jurorka, Soft Man \\
+7 & flat 2400 & 10 & Isera (19\%) & \textbf{1} & Isera (1) & Bella Nina, Isera \\
+8 & steeple 3800 & 11 & Ramuntcho (14\%) & 2 & Reggaeton (2) & Reggaeton \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Our pick won 4 of the 8 races and was in the top three in 6 of them; random guessing gives 1.1 winners on average. The experts' top-rated horses (choosing randomly when several had the same rating) would also have won 4.0 races on average, but the experts ordered the whole field better (average Spearman 0.59 vs our 0.36). The mistakes show the limits of a model that only looks at past positions: in race~2 the winner had only one previous start, in which it fell, so our model put it last, and debutants in the two-year-old races get a low score. The experts also know the pedigree, the trainers and the stables. Eight races are far too few to draw real conclusions, but the result agrees with what we saw in Hong Kong: the model is clearly better than chance and worse than people who follow racing.
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{Why the foundation models lose.} Our series are very short and noisy, while these models were pretrained mostly on longer and smoother series. Race covariates (gate, class, jockey form) have a meaning that a general model first has to learn from our data, and a small LSTM trained directly on 40 thousand sequences does exactly that.
+\item \textbf{Data.} Horse histories start in January 2020, so older horses look like newcomers at the beginning; about 5\% of race days are missing in the source; there are no official ratings, sectional times are incomplete, and the PI also contains noise from the pace of the race.
+\item \textbf{Fine-tuning.} Only Chronos-2 was fine-tuned fully; for Timestral and TimesFM-3 the code is ready, but full runs need a GPU or several hours of CPU. XGBoost results can change by about one percentage point between library versions.
+\item \textbf{Live data.} The database ends on 15 July 2026 and the application does not download new results; predicting current Hong Kong races would need a scraper. One race day of 8 races in Poland is only an illustration, not a real test.
+\end{itemize}
+
+\section{Conclusion}
+On Hong Kong races a small LSTM trained on our own data with race information was the best model (23.5\% winners, Spearman 0.401). It was clearly better than XGBoost and much better than the zero-shot foundation models, which did not even beat a simple average of past results. Fine-tuning Chronos-2 is cheap (minutes of CPU, 10\% of the data, a 4.7\,MB LoRA adapter) and clearly better than zero-shot, but it is still behind the networks we trained ourselves, mainly for horses with few starts, and training it four times longer gave the same result. The betting market is still the best predictor, and our model does not add anything to the odds. A simpler version of the model, trained only on finishing positions, picked 4 of 8 winners at a Polish race meeting. If we continued the project, we would fine-tune Timestral and TimesFM-3 on a GPU, estimate the uncertainty separately for each horse to get better probabilities, and write a scraper for current Hong Kong races.
+
+\begin{thebibliography}{99}\small
+\setlength{\itemsep}{0pt}
+\bibitem{ansari2024chronos} A.~F.~Ansari et al. Chronos: Learning the language of time series. \emph{Transactions on Machine Learning Research}, 2024.
+\bibitem{ansari2025chronos2} A.~F.~Ansari et al. Chronos-2: From univariate to universal forecasting. Amazon technical report, 2025.
+\bibitem{auer2025tirex} A.~Auer et al. TiRex: Zero-shot forecasting across long and short horizons with enhanced in-context learning. 2025.
+\bibitem{bai2018tcn} S.~Bai, J.~Z.~Kolter, V.~Koltun. An empirical evaluation of generic convolutional and recurrent networks for sequence modeling. arXiv:1803.01271, 2018.
+\bibitem{benter1994} W.~Benter. Computer based horse race handicapping and wagering systems: a report. In \emph{Efficiency of Racetrack Betting Markets}, 1994.
+\bibitem{bolton1986} R.~N.~Bolton, R.~G.~Chapman. Searching for positive returns at the track: a multinomial logit model for handicapping horse races. \emph{Management Science}, 32(8), 1986.
+\bibitem{chen2016xgboost} T.~Chen, C.~Guestrin. XGBoost: A scalable tree boosting system. \emph{KDD}, 2016.
+\bibitem{das2024timesfm} A.~Das, W.~Kong, R.~Sen, Y.~Zhou. A decoder-only foundation model for time-series forecasting. \emph{ICML}, 2024.
+\bibitem{efron1993} B.~Efron, R.~J.~Tibshirani. \emph{An Introduction to the Bootstrap}. Chapman \& Hall, 1993.
+\bibitem{hochreiter1997lstm} S.~Hochreiter, J.~Schmidhuber. Long short-term memory. \emph{Neural Computation}, 9(8), 1997.
+\bibitem{hu2022lora} E.~J.~Hu et al. LoRA: Low-rank adaptation of large language models. \emph{ICLR}, 2022.
+\end{thebibliography}
+
+\noindent\small\textbf{Code and data:} the repository contains the whole pipeline, all result files and the application (see \texttt{README.md}).
+\end{document}

@@ -1,0 +1,5094 @@
+{
+ "meeting": "2026-11-11",
+ "track": "Wrocław-Partynice",
+ "races": [
+  {
+   "race_no": 1,
+   "name": "Nagroda LOTTO",
+   "start": "11:00",
+   "distance": 1400,
+   "discipline": "flat",
+   "winning_time": "1:30,2",
+   "prize": 24000,
+   "conditions": "Gonitwa dla 2-letnich koni II grupy. Nagrody dodatkowe dla hodowców i właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych."
+  },
+  {
+   "race_no": 2,
+   "name": "Nagroda Working Equitation Polska",
+   "start": "11:30",
+   "distance": 3000,
+   "discipline": "hurdle",
+   "winning_time": "3:34,0",
+   "prize": 28000,
+   "conditions": "Gonitwa pod patronatem Polskiego Klubu Wyścigów Konnych. Międzynarodowa gonitwa z płotami dla 3-letnich koni. Waga 66 kg. Konie, które biegały w gonitwie z płotami niosą 2 kg nadwagi. Za każdą sumę 14 000 zł wygraną w gonitwach z płotami dodatkowo 1 kg nadwagi. Maksymalna nadwaga 4 kg. Klacze korzystają z 2 kg ulgi wagi. Nie jest stosowana ulga wagi za kategorie jeździeckie. Ulga wagi dla koni półkrwi nie przysługuje koniom, które w rodowodzie do V pokolenia włącznie posiadają co najmniej 87,5% pełnej krwi angielskiej. Nagrody dodatkowe dla hodowców i właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych. Nagrody dodatkowe dla właścicieli koni trenowanych w Polsce, a także właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych, pod którego patronatem rozgrywana jest gonitwa."
+  },
+  {
+   "race_no": 3,
+   "name": "Nagroda KOWR",
+   "start": "12:00",
+   "distance": 1600,
+   "discipline": "flat",
+   "winning_time": "1:44,5",
+   "prize": 29000,
+   "conditions": "Cykl gonitw pod patronatem KOWR. Gonitwa dla 2-letnich koni I grupy hodowli krajowej wpisanych do Polskiej Księgi Stadnej Koni Pełnej Krwi Angielskiej (PSB)."
+  },
+  {
+   "race_no": 4,
+   "name": "Nagroda gen. Tadeusza Bora-Komorowskiego",
+   "start": "12:30",
+   "distance": 3400,
+   "discipline": "hurdle",
+   "winning_time": "4:00,0",
+   "prize": 28000,
+   "conditions": "Gonitwa pod patronatem Polskiego Klubu Wyścigów Konnych. Międzynarodowa gonitwa z płotami dla 4-letnich i starszych koni. Waga dla koni 4-letnich 67 kg, dla koni 5-letnich i starszych 69 kg. Za każdą sumę 10 000 zł wygraną w gonitwach z płotami w 2026 r. 1 kg nadwagi. Klacze 4-, 5- i 6-letnie korzystają z 2 kg ulgi wagi. Nie jest stosowana ulga wagi za kategorie jeździeckie. Ulga wagi dla koni półkrwi nie przysługuje koniom, które w rodowodzie do V pokolenia włącznie posiadają co najmniej 87,5% pełnej krwi angielskiej. Nagrody dodatkowe dla hodowców i właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych. Nagrody dodatkowe dla właścicieli koni trenowanych w Polsce, a także właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych, pod którego patronatem rozgrywana jest gonitwa."
+  },
+  {
+   "race_no": 5,
+   "name": "Nagroda Wyższej Szkółki Jazdy – Partynice",
+   "start": "13:00",
+   "distance": 1907,
+   "discipline": "flat",
+   "winning_time": "2:06,6",
+   "prize": 16000,
+   "conditions": "Gonitwa dla 3-letnich i starszych koni wyłącznie IV grupy. Nagrody dodatkowe dla hodowców i właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych."
+  },
+  {
+   "race_no": 6,
+   "name": "Nagroda Tadeusza Dachowskiego",
+   "start": "13:30",
+   "distance": 3400,
+   "discipline": "steeplechase",
+   "winning_time": "4:18,3",
+   "prize": 36000,
+   "conditions": "Gonitwa pod patronatem Polskiego Klubu Wyścigów Konnych. Międzynarodowa gonitwa z przeszkodami dla 4-letnich koni oraz 5-letnich, które nie biegały w gonitwach z przeszkodami przed 1.01.2026. Waga dla koni 4-letnich 67 kg, dla koni 5-letnich 69 kg. Konie, które debiutują w gonitwie z przeszkodami, korzystają z 2 kg ulgi wagi. Za każdą sumę 9 000 zł wygraną w gonitwach z przeszkodami w 2026 r. 1 kg nadwagi. Maksymalna nadwaga 4 kg. Klacze korzystają z 2 kg ulgi wagi. Nie jest stosowana ulga wagi za kategorie jeździeckie. Ulga wagi dla koni półkrwi nie przysługuje koniom, które w rodowodzie do V pokolenia włącznie posiadają co najmniej 87,5% pełnej krwi angielskiej. Nagrody dodatkowe dla hodowców i właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych. Nagrody dodatkowe dla właścicieli koni trenowanych w Polsce, a także właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych, pod którego patronatem rozgrywana jest gonitwa."
+  },
+  {
+   "race_no": 7,
+   "name": "Nagroda Wrocławskiej Ligi Hobby Horse",
+   "start": "14:00",
+   "distance": 2400,
+   "discipline": "flat",
+   "winning_time": "2:40,1",
+   "prize": 19000,
+   "conditions": "Gonitwa handikapowa III grupy dla 3-letnich i starszych koni. Wagi według handikapu generalnego: 4-letnie i starsze minus 4 kg, 3-letnie minus 6 kg. Waga minimalna w gonitwie 52 kg - konie, które na podstawie warunków gonitwy nie osiągną wagi minimalnej, poniosą 52 kg. Nagrody dodatkowe dla hodowców i właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych."
+  },
+  {
+   "race_no": 8,
+   "name": "Nagroda Zamknięcia Sezonu",
+   "start": "14:30",
+   "distance": 3800,
+   "discipline": "steeplechase",
+   "winning_time": "4:44,3",
+   "prize": 36000,
+   "conditions": "Gonitwa pod patronatem Polskiego Klubu Wyścigów Konnych. Międzynarodowa gonitwa z przeszkodami dla 5-letnich i starszych koni. Waga 69 kg. Konie, które w 2026 r. nie wygrały w gonitwach z przeszkodami sumy 9 000 zł, korzystają z 2 kg ulgi wagi, 18 000 zł – 1 kg. Za każdą sumę 9 000 zł wygraną ponad 18 000 zł – 1 kg nadwagi. Klacze 5- i 6-letnie korzystają z 2 kg ulgi wagi. Nie jest stosowana ulga wagi za kategorie jeździeckie. Ulga wagi dla koni półkrwi nie przysługuje koniom, które w rodowodzie do V pokolenia włącznie posiadają co najmniej 87,5% pełnej krwi angielskiej. Nagrody dodatkowe dla hodowców i właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych. Nagrody dodatkowe dla właścicieli koni trenowanych w Polsce, a także właścicieli koni hodowli krajowej funduje Polski Klub Wyścigów Konnych, pod którego patronatem rozgrywana jest gonitwa."
+  }
+ ],
+ "runners": [
+  {
+   "race_no": 1,
+   "number": 1,
+   "horse": "Double Me",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 2l.",
+   "stars": 3,
+   "trainer": "Ł. Such",
+   "jockey": "B. Kalysbek Uulu",
+   "weight": 57.0,
+   "n_starts": 4,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 3,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (II) Nagroda Kowr. 24000 zł. Nastrój 57, Sobotnia Noc 56, Double Me 56 (B. Kalysbek Uulu), Król Serce 58, Ikona Piękna 56, Taka Takata 56. 1600-1’43,7; l. elast. (3.2); 2½-1½-7-5-11"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 5,
+     "field": 7,
+     "text": "Wrocław, 04.10.26 (II) Nagroda Lotto. 24000 zł. Royal Dash 57, Kontradmirał 57 , Ganador 57, Flying Doctor 57, Double Me 56 (K. Kamińska), Taka Takata 57. 1600-1’41,4; l. elast. (3.1); 8-4-2-2½-11"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 5,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (II) 24000 zł. Mandragora 57, Kontradmirał 57 , Nastrój 57, Sobotnia Noc 56, Double Me 57 (K. Grzybowski), Tiara 56. 1400-1’28,4; l. elast. (3.1); 4-1½-szy.-7-19"
+    }
+   ]
+  },
+  {
+   "race_no": 1,
+   "number": 2,
+   "horse": "Dziewanna",
+   "finish_pos": 6.0,
+   "status": "ran",
+   "info": "(POL) klacz, kaszt., 2l.",
+   "stars": 2,
+   "trainer": "J. Domańska",
+   "jockey": "A. Turgaev",
+   "weight": 57.0,
+   "n_starts": 0,
+   "days_since_last": null,
+   "form": [],
+   "past_races": []
+  },
+  {
+   "race_no": 1,
+   "number": 3,
+   "horse": "Bombasticfantastic",
+   "finish_pos": 7.0,
+   "status": "ran",
+   "info": "(IRE) ogier, kaszt., 2l.",
+   "stars": 4,
+   "trainer": "M. Stanisławska",
+   "jockey": "M. Zholchubekov",
+   "weight": 58.0,
+   "n_starts": 2,
+   "days_since_last": 59.0,
+   "form": [
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 4,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (II) 24000 zł. Winajarka 57, Lady Crown 57, Moon Buster 57, Bombasticfantastic 57 (S. Abaev), Rock Mass 57, Free Eagle Spirit 57. 1400-1’30,0; l. elast. (3.1); ½-4½-½-3-9"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1200,
+     "pos": 3,
+     "field": 5,
+     "text": "Wrocław, 09.08.26 (II) 24000 zł. Oleksi Warrior 57, Lady Crown 56½, Bombasticfantastic 57 (A. Reznikov), Rock Mass 57. 1200-1’13,8; l. elast. (2.7); 4½-2½-szy."
+    }
+   ]
+  },
+  {
+   "race_no": 1,
+   "number": 4,
+   "horse": "Duke Eliott",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(IRE) ogier, gn., 2l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Dogdurbek Uulu",
+   "weight": 58.0,
+   "n_starts": 0,
+   "days_since_last": null,
+   "form": [],
+   "past_races": []
+  },
+  {
+   "race_no": 1,
+   "number": 5,
+   "horse": "Pleasure Park",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(POL) ogier, gn., 2l.",
+   "stars": 4,
+   "trainer": "M. Borkowski",
+   "jockey": "D. Perovic",
+   "weight": 58.0,
+   "n_starts": 0,
+   "days_since_last": null,
+   "form": [],
+   "past_races": []
+  },
+  {
+   "race_no": 1,
+   "number": 6,
+   "horse": "Joanna Dark",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(FR) klacz, gn., 2l.",
+   "stars": 3,
+   "trainer": "M. Stanisławska",
+   "jockey": "S. Mura",
+   "weight": 57.0,
+   "n_starts": 0,
+   "days_since_last": null,
+   "form": [],
+   "past_races": []
+  },
+  {
+   "race_no": 1,
+   "number": 7,
+   "horse": "Znak Czasu",
+   "finish_pos": null,
+   "status": "non-runner",
+   "info": "(POL) ogier, gn., 2l.",
+   "stars": 2,
+   "trainer": "J. Domańska",
+   "jockey": "K. Kamińska",
+   "weight": 58.0,
+   "n_starts": 0,
+   "days_since_last": null,
+   "form": [],
+   "past_races": []
+  },
+  {
+   "race_no": 1,
+   "number": 8,
+   "horse": "Kontradmirał",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(POL) ogier, c. gn., 2l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Mazur",
+   "weight": 58.0,
+   "n_starts": 2,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 2,
+     "field": 7,
+     "text": "Wrocław, 04.10.26 (II) Nagroda Lotto. 24000 zł. Royal Dash 57, Kontradmirał 57 (K. Grzybowski), Ganador 57, Flying Doctor 57, Double Me 56 , Taka Takata 57. 1600-1’41,4; l. elast. (3.1); 8-4-2-2½-11"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 2,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (II) 24000 zł. Mandragora 57, Kontradmirał 57 (S. Mura), Nastrój 57, Sobotnia Noc 56, Double Me 57 , Tiara 56. 1400-1’28,4; l. elast. (3.1); 4-1½-szy.-7-19"
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 1,
+   "horse": "Don Star",
+   "finish_pos": null,
+   "status": "non-runner",
+   "info": "(POL) ogier, c. gn., 3l.",
+   "stars": 3,
+   "trainer": "P. Pałczyński",
+   "jockey": "P. Pałczyński",
+   "weight": 66.0,
+   "n_starts": 8,
+   "days_since_last": 81.0,
+   "form": [
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-08-22",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 6,
+     "field": 7,
+     "text": "Warszawa, 22.08.26 (III) 19000 zł. Starred 55, Art Shadow 57, Marynika 57, Light of Treville 57, Słodka Czekolada 59, Don Star 55 (Z. Mosoń). 1600-1’40,8; l. elast. (3.2); 1¾-¾-3-12-2½"
+    },
+    {
+     "date": "2026-07-19",
+     "track": "Sopot",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 5,
+     "field": 6,
+     "text": "Sopot, 19.07.26 (IV) Memoriał Leszka Gniazdowskiego. 12400 zł. Kodigara 61, Atlantic Diamond 59, Totus Kr 59, Smokey Jam 59, Don Star 61 (K. Kamińska). 1600-1’38,0; lekki (2.1); 5-10-1-13"
+    },
+    {
+     "date": "2026-05-10",
+     "track": "Warszawa",
+     "category": "I",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 7,
+     "field": 7,
+     "text": "Warszawa, 10.05.26 (I) Nagroda Irandy. 28000 zł. Rondnoir 56, Gruman 56, Time For The Star 56, Player 56, Rysiek 55, Havier 56, Don Star 55 (K. Kamińska). 2000-2’04; elast. (3.4); 1¼-2½-8-3½-5½-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 2,
+   "horse": "Theofahan",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(GER) wałach, kaszt., 3l.",
+   "stars": 3,
+   "trainer": "C. Pawlak",
+   "jockey": "A. N. Sassoli",
+   "weight": 66.0,
+   "n_starts": 5,
+   "days_since_last": 129.0,
+   "form": [
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 12,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-07-05",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 9,
+     "field": 11,
+     "text": "Warszawa, 05.07.26 (III) 19000 zł. Arkansas City 57, Alihandro 58, Summer Gold 57½, Damina 57½, Rysiek 61½, Isera 57, Quick As Thunder 50½, Lorenza 59, Theofahan 43 (A. Gil), Szekla 51. 1600-1’38,4; l. elast. (3.1); 3-2-1¾-¾-3½-łeb-3½-½-kr. łeb"
+    },
+    {
+     "date": "2026-06-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 4,
+     "field": 6,
+     "text": "Wrocław, 04.06.26 (III) Nagroda Lotto. 19000 zł. Time Secret 57, Black Flash 59, Dżudie 57 , Theofahan 59 (K. Mazur), Axis Power 57. 1907-2’00,7; l. elast. (2.8); kr. łeb-4-14-12"
+    },
+    {
+     "date": "2026-05-17",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2200,
+     "pos": 9,
+     "field": 10,
+     "text": "Warszawa, 17.05.26 (III) 19000 zł. Miss Sofii 57, Zen Legacy 57, Adelajde 57, Milson 59, Merkucjo 59, Assemble The Army 59, Nouki 56, Darfur 60, Theofahan 59 (K. Mazur). 2200-2’23,8; elast. (3.8); ¾-¾-4½-2½-szy.-7-9-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 3,
+   "horse": "Kendars Shadow",
+   "finish_pos": 7.0,
+   "status": "ran",
+   "info": "(FR) wałach, s., 3l.",
+   "stars": 3,
+   "trainer": "J. Nováková (CZE)",
+   "jockey": "G. Volpe",
+   "weight": 68.0,
+   "n_starts": 5,
+   "days_since_last": 11.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-31",
+     "track": "Pardubice (CZE)",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2800,
+     "pos": 5,
+     "field": 11,
+     "text": "Pardubice (CZE), 31.10.26 (IV) 60 000 Kc. Reichenberg 64, Charmente 57, Sadaviya 58, Danthea Rose 60, Kendars Shadow 60½ (T. Podraska), Dugrey 58, Be In Time 59, Survivor 62, Medulinek 59, Wajoletta 57. 2800-3’20,78; (3.8); 1¾-2¼-3¼-1-4¼-1¼-16-3¼-dal."
+    },
+    {
+     "date": "2026-04-19",
+     "track": "Praha (CZE)",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2210,
+     "pos": 4,
+     "field": 11,
+     "text": "Praha (CZE), 19.04.26 (IV) 60 000 Kc. Parasat 57, Love Cross 56½, Shadow Shagaro 57½, Kendars Shadow 57 (A. Florian), In Tess Tella 58½, Dariella 58, Lord Roseburg 57½, Nerugia 56, Upper Side Gold 57, Vademico First 58. 2210-2’28,21; (3.6); 11-szyja-3¼-2¾-2¾-1½-2¼-1¾-3½"
+    },
+    {
+     "date": "2026-04-03",
+     "track": "Praha (CZE)",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1800,
+     "pos": 7,
+     "field": 12,
+     "text": "Praha (CZE), 03.04.26 (IV) 60 000 Kc. Flynn Rider 59, In Tess Tella 60½, Happy Morning 57, Nonac 55½, Princess Hana 56½, Nerugia 56, Kendars Shadow 57 (F. Hellebrand), Wesna 56½, Mr Delon 56½, Vademico First 58, Valeriana 52. 1800-1’55,56; (3.2); ¾-1¾-1½-½-szyja-6-7-4-7-8"
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 4,
+   "horse": "Targoszyn",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(POL) ogier, gn., 3l.",
+   "stars": 2,
+   "trainer": "Ł. Such",
+   "jockey": "T. Polesná",
+   "weight": 66.0,
+   "n_starts": 8,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 8,
+     "field": 9,
+     "text": "Wrocław, 04.10.26 (III) Gonitwa O Puchar Prędkości Moico. 19000 zł. Rysiek 55, Kizil 60, Isera 55, Claycastle 56, Umań 60½, Tequila Shot 59, Igraszka 52, Targoszyn 52 (K. Kamińska). 2400-2’36,9; l. elast. (3.1); ½-2-5-1¼-3-15-¾"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 7,
+     "field": 8,
+     "text": "Wrocław, 13.09.26 (IV) 16000 zł. Isera 58, Irish Kiss 52, Rysiek 58, Atlantic Diamond 59½, Milson 61, Maynard 60½, Targoszyn 52 (K. Kamińska). 1907-2’01,6; l. elast. (3.1); 1-¾-9-3½-7-11"
+    },
+    {
+     "date": "2026-08-15",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1800,
+     "pos": 6,
+     "field": 8,
+     "text": "Warszawa, 15.08.26 (IV) Gonitwa Uczniowska (9). 16000 zł. Piorun 58, Turandot 58, Szekla 57, Thunder Storm 58, Saper 57, Targoszyn 58 (Z. Mosoń), Thulio 58 - koń zwolniony z dyspozycji sędziego startera. 1800-1’53,9; l. elast. (3.1); 12-1¼-kr. łeb-2½-4"
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 5,
+   "horse": "Miss Lucky",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 3l.",
+   "stars": 5,
+   "trainer": "G. W. Wróblewski (CZE)",
+   "jockey": "R. Benš",
+   "weight": 66.0,
+   "n_starts": 8,
+   "days_since_last": 32.0,
+   "form": [
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-10",
+     "track": "Pardubice (CZE)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3200,
+     "pos": 4,
+     "field": 8,
+     "text": "Pardubice (CZE), 10.10.26 (płoty) 300 000 Kc. Hector The King 68, Belibaste 68, Dschingis Wells 68, Miss Lucky 66 (R. Bens), Doctor Marvel 68, Age Of Absarok 68, Agent Chris 68-koń nie ukończył gonitwy-zatrzymany. 3200-4’10,34; (3.4); 4¾-łeb-¾-9-dal."
+    },
+    {
+     "date": "2026-09-12",
+     "track": "Slusovice (CZE)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 2800,
+     "pos": 1,
+     "field": 8,
+     "text": "Slusovice (CZE), 12.09.26 (płoty) 65 000 Kc. Miss Lucky 66 (R. Bens), Hector The King 68½, Wedlock 67, Belibaste 64½, Saymon 67, Alagoa 66, Thrummer 68. 2800-3’17,71; (4.0); 9-¾-8-12-2½-3½"
+    },
+    {
+     "date": "2026-05-24",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 1,
+     "field": 7,
+     "text": "Wrocław, 24.05.26 (III) 19000 zł. Miss Lucky 59 (A. Burakiewicz), Marvelous Love 57, Karakal 59, Terranova 56, Harbir 61, Antybiotyk 56. 1907-2’04,8; elast. (3.3); 1¼-8-½-¾-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 6,
+   "horse": "Devadeja",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(SWE) wałach, gn., 3l.",
+   "stars": 4,
+   "trainer": "M. Borkowski",
+   "jockey": "M. Novák",
+   "weight": 68.0,
+   "n_starts": 3,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3000,
+     "pos": 6,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (płoty) Nagroda Przewodniczącego Sejmiku Dolnośląskiego. 60000 zł. Malagenia 64, Marvelous Love 66, Darfur 67, Dżudie 65 , Sigma 66, Devadeja 68 (M. Novák). 3000-3’28,1; l. elast. (3.2); 9-¾-15-4½-¾"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 2800,
+     "pos": 4,
+     "field": 10,
+     "text": "Wrocław, 06.09.26 (płoty) Gonitwa Toru Wyścigowego W Pardubicach - Nagroda Tim Catering. 28000 zł. Malagenia 67, Marvelous Love 68, Oakley Martini 66, Devadeja 68 (M. Novák), Darfur 68, Love Cross 66, Dżudie 66 , Frezja 67 - Nie ukończył gonitwy koń zatrzymany, Saymon 66 - Nie ukończył gonitwy koń zatrzymany. 2800-3’09,7; l. elast. (2.9); 6-1¼-9-3-1½-3½"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 2800,
+     "pos": null,
+     "field": 10,
+     "text": "Wrocław, 09.08.26 (płoty) Nagroda Tunisa. 28000 zł. Sigma 66½, Darfur 67, Oakley Martini 65, Dżudie 64 , Terranova 66, Neck And Heels 68, Frezja 68, Gifton 68, Devadeja 66 (Koń nie ukończył gonitwy - upadek jeźdźca; A. N. Sassoli). 2800-3’12,4; lekki (2.5); 3-4-2½-8-5½-21-82"
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 7,
+   "horse": "Dream Big",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(POL) ogier, c. gn., 3l.",
+   "stars": 3,
+   "trainer": "Ł. Such",
+   "jockey": "Pe. Tůma",
+   "weight": 67.0,
+   "n_starts": 9,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": null,
+     "field": 10,
+     "text": "Wrocław, 18.10.26 (III) Nagroda Lotto. 19000 zł. Voila Christine 55½, Summer Gold 56, Kakao Blue 58½, Alihandro 52, So Ellmar 55, Akurat 60, Dacinni 56½, Shevooha 53½, Dream Big 56 (Zwolniony z dyspozycji sędziego startera; B. Kalysbek Uulu). 1600-1’40,2; l. elast. (3.2); 2½-½-4-1¼-3-4½-19"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": null,
+     "field": 10,
+     "text": "Wrocław, 13.09.26 (III) Nagroda Lotto. 19000 zł. Akurat 60, Dacinni 54, Mr Nunek 62, Tomiris 61½, Freccetta 52, Havier 52, Claycastle 59, Tequila Shot 61, Dream Big 52 (Zwolniony z dyspozycji sędziego startera; A. Handke). 1600-1’39,7; l. elast. (3.1); 1¼-1¼-nos-1¾-¾-8-5"
+    },
+    {
+     "date": "2026-08-16",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1300,
+     "pos": 3,
+     "field": 11,
+     "text": "Warszawa, 16.08.26 (IV) 16000 zł. Stella Dal Cielo 61, Demetra Queen 58, Dream Big 62 (K. Grzybowski), Lady Zilla 61, Korynt 59, Faster Than Rocket 55, Victoria Grande 61, Buckeye Bullet 62, Black Again 56, California Start 57 - koń zwolniony z dyspozycji sędziego startera. 1300-1’19,4; l. elast. (3.2); 3-½-4-nos-kr. łeb-5-kr. łeb-23"
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 8,
+   "horse": "Lady Beaumec",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(FR) klacz, s., 3l.",
+   "stars": 5,
+   "trainer": "Pa. Tuma (CZE)",
+   "jockey": "O. Velek",
+   "weight": 66.0,
+   "n_starts": 1,
+   "days_since_last": 11.0,
+   "form": [
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-31",
+     "track": "Pardubice (CZE)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3200,
+     "pos": null,
+     "field": 9,
+     "text": "Pardubice (CZE), 31.10.26 (płoty) 75 000 Kc. Love Cross 64½, Wedlock 67½, Classic One 66½, Wildfeuer 68, Agent Chris 64, Saymon 66½-koń nie ukończył gonitwy-upadek jeźdźca, Lady Beaumec 66 (koń nie ukończył gonitwy-upadek jeźdźca; J. Faltejsek), Princess Hana 63½-koń nie ukończył gonitwy-zatrzymany. 3200-4’04,32; (3.8); 8-20-dal-6"
+    }
+   ]
+  },
+  {
+   "race_no": 2,
+   "number": 9,
+   "horse": "Dżudie",
+   "finish_pos": 6.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 3l.",
+   "stars": 4,
+   "trainer": "M. Stanisławska",
+   "jockey": "J. Odložil",
+   "weight": 68.0,
+   "n_starts": 10,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 7,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3000,
+     "pos": 4,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (płoty) Nagroda Przewodniczącego Sejmiku Dolnośląskiego. 60000 zł. Malagenia 64, Marvelous Love 66, Darfur 67, Dżudie 65 (R. Benš), Sigma 66, Devadeja 68 . 3000-3’28,1; l. elast. (3.2); 9-¾-15-4½-¾"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 2800,
+     "pos": 7,
+     "field": 10,
+     "text": "Wrocław, 06.09.26 (płoty) Gonitwa Toru Wyścigowego W Pardubicach - Nagroda Tim Catering. 28000 zł. Malagenia 67, Marvelous Love 68, Oakley Martini 66, Devadeja 68 , Darfur 68, Love Cross 66, Dżudie 66 (M. Kvapil), Frezja 67 - Nie ukończył gonitwy koń zatrzymany, Saymon 66 - Nie ukończył gonitwy koń zatrzymany. 2800-3’09,7; l. elast. (2.9); 6-1¼-9-3-1½-3½"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 2800,
+     "pos": 4,
+     "field": 10,
+     "text": "Wrocław, 09.08.26 (płoty) Nagroda Tunisa. 28000 zł. Sigma 66½, Darfur 67, Oakley Martini 65, Dżudie 64 (R. Benš), Terranova 66, Neck And Heels 68, Frezja 68, Gifton 68, Devadeja 66 - Koń nie ukończył gonitwy - upadek jeźdźca. 2800-3’12,4; lekki (2.5); 3-4-2½-8-5½-21-82"
+    }
+   ]
+  },
+  {
+   "race_no": 3,
+   "number": 1,
+   "horse": "Sobotnia Noc",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(POL) klacz, kaszt., 2l.",
+   "stars": 4,
+   "trainer": "M. Kryszyłowicz",
+   "jockey": "M. Kryszyłowicz",
+   "weight": 57.0,
+   "n_starts": 3,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 2,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (II) Nagroda Kowr. 24000 zł. Nastrój 57 , Sobotnia Noc 56 (M. Kryszyłowicz), Double Me 56, Król Serce 58, Ikona Piękna 56, Taka Takata 56. 1600-1’43,7; l. elast. (3.2); 2½-1½-7-5-11"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 4,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (II) 24000 zł. Mandragora 57 , Kontradmirał 57, Nastrój 57 , Sobotnia Noc 56 (M. Kryszyłowicz), Double Me 57, Tiara 56. 1400-1’28,4; l. elast. (3.1); 4-1½-szy.-7-19"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1200,
+     "pos": 4,
+     "field": 6,
+     "text": "Wrocław, 09.08.26 (II) 24000 zł. Zoja 56½ , Strachocina 57, Nastrój 57 , Sobotnia Noc 56 (M. Kryszyłowicz), Mandragora 56 . 1200-1’14,0; l. elast. (2.7); szy.-6-4-1"
+    }
+   ]
+  },
+  {
+   "race_no": 3,
+   "number": 2,
+   "horse": "Nastrój",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(POL) ogier, gn., 2l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "D. Perovic",
+   "weight": 58.0,
+   "n_starts": 3,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 1,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (II) Nagroda Kowr. 24000 zł. Nastrój 57 (S. Abaev), Sobotnia Noc 56 , Double Me 56, Król Serce 58, Ikona Piękna 56, Taka Takata 56. 1600-1’43,7; l. elast. (3.2); 2½-1½-7-5-11"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 3,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (II) 24000 zł. Mandragora 57 , Kontradmirał 57, Nastrój 57 (S. Abaev), Sobotnia Noc 56 , Double Me 57, Tiara 56. 1400-1’28,4; l. elast. (3.1); 4-1½-szy.-7-19"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1200,
+     "pos": 3,
+     "field": 6,
+     "text": "Wrocław, 09.08.26 (II) 24000 zł. Zoja 56½ , Strachocina 57, Nastrój 57 (S. Abaev), Sobotnia Noc 56 , Mandragora 56 . 1200-1’14,0; l. elast. (2.7); szy.-6-4-1"
+    }
+   ]
+  },
+  {
+   "race_no": 3,
+   "number": 3,
+   "horse": "Zoja",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 2l.",
+   "stars": 4,
+   "trainer": "Ł. Such",
+   "jockey": "B. Kalysbek Uulu",
+   "weight": 57.0,
+   "n_starts": 2,
+   "days_since_last": 66.0,
+   "form": [
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-09-06",
+     "track": "Warszawa",
+     "category": "I",
+     "discipline": "flat",
+     "distance": 1300,
+     "pos": 2,
+     "field": 4,
+     "text": "Warszawa, 06.09.26 (I) Nagroda Kadyksa. 29000 zł. Barca 57, Zoja 56 (M. Abik), Imbir 57. 1300-1’21,6; elast. (3.3); 3-1¾"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1200,
+     "pos": 1,
+     "field": 6,
+     "text": "Wrocław, 09.08.26 (II) 24000 zł. Zoja 56½ (B. Kalysbek Uulu), Strachocina 57, Nastrój 57 , Sobotnia Noc 56 , Mandragora 56 . 1200-1’14,0; l. elast. (2.7); szy.-6-4-1"
+    }
+   ]
+  },
+  {
+   "race_no": 3,
+   "number": 4,
+   "horse": "Mandragora",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 2l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Mazur",
+   "weight": 58.0,
+   "n_starts": 3,
+   "days_since_last": 39.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-03",
+     "track": "Warszawa",
+     "category": "B",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 4,
+     "field": 8,
+     "text": "Warszawa, 03.10.26 (B) Nagroda Intensa. 60000 zł. Strachocina 56, Imbir 57, Jagna 56, Mandragora 56 (S. Urmatbek Uulu), Barca 57, Król Serce 57½, Tymotka 56. 1400-1’28,1; elast. (3.4); 2-½-szy.-4-11-3½"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 1,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (II) 24000 zł. Mandragora 57 (K. Mazur), Kontradmirał 57, Nastrój 57 , Sobotnia Noc 56 , Double Me 57, Tiara 56. 1400-1’28,4; l. elast. (3.1); 4-1½-szy.-7-19"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1200,
+     "pos": 5,
+     "field": 6,
+     "text": "Wrocław, 09.08.26 (II) 24000 zł. Zoja 56½ , Strachocina 57, Nastrój 57 , Sobotnia Noc 56 , Mandragora 56 (A. Turgaev). 1200-1’14,0; l. elast. (2.7); szy.-6-4-1"
+    }
+   ]
+  },
+  {
+   "race_no": 3,
+   "number": 5,
+   "horse": "Iluzja",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(CZE) klacz, gn., 2l.",
+   "stars": 3,
+   "trainer": "M. Stanisławska",
+   "jockey": "S. Mura",
+   "weight": 57.0,
+   "n_starts": 0,
+   "days_since_last": null,
+   "form": [],
+   "past_races": []
+  },
+  {
+   "race_no": 3,
+   "number": 6,
+   "horse": "Jankes",
+   "finish_pos": null,
+   "status": "non-runner",
+   "info": "(POL) wałach, kaszt., 2l.",
+   "stars": 3,
+   "trainer": "Ł. Such",
+   "jockey": "E. Zamudin Uulu",
+   "weight": 57.0,
+   "n_starts": 0,
+   "days_since_last": null,
+   "form": [],
+   "past_races": []
+  },
+  {
+   "race_no": 3,
+   "number": 7,
+   "horse": "Taka Takata",
+   "finish_pos": null,
+   "status": "non-runner",
+   "info": "(POL) klacz, c. gn., 2l.",
+   "stars": 2,
+   "trainer": "P. Pałczyński",
+   "jockey": "K. Suleymanova",
+   "weight": 56.0,
+   "n_starts": 2,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 6,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (II) Nagroda Kowr. 24000 zł. Nastrój 57 , Sobotnia Noc 56 , Double Me 56, Król Serce 58, Ikona Piękna 56, Taka Takata 56 (K. Kamińska). 1600-1’43,7; l. elast. (3.2); 2½-1½-7-5-11"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 6,
+     "field": 7,
+     "text": "Wrocław, 04.10.26 (II) Nagroda Lotto. 24000 zł. Royal Dash 57, Kontradmirał 57, Ganador 57, Flying Doctor 57, Double Me 56, Taka Takata 57 (S. Urmatbek Uulu). 1600-1’41,4; l. elast. (3.1); 8-4-2-2½-11"
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 1,
+   "horse": "Son of Jameson",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(IRE) wałach, gn., 5l.",
+   "stars": 4,
+   "trainer": "V. Lempochnerová (CZE)",
+   "jockey": "J. Odložil",
+   "weight": 69.0,
+   "n_starts": 11,
+   "days_since_last": 66.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3400,
+     "pos": 6,
+     "field": 30,
+     "text": "Wrocław, 06.09.26 (płoty) Nagroda Trigar. 28000 zł. , Rontmartre 68 , Sigismundus Rex 69 , Pianistka 67, Aremis 67, Maximiliano 69 , Son of Jameson 70 (J. Ilík), Marechal Desjy 69- koń nie ukończył gonitwy-zatrzymany, Kador 67 - Koń nie ukończył gonitwy, upadek jeźdźca. 3400-3’57,1; l. elast. (2.9); 11-7-4-19-szy. Slušovice (CZE), 04.07.26 (płoty) 65 000 Kč. Dzazman 66, Son of Jameson 69½ (J. Bartos), Stylhara 69, Celestine 66½, Diego Dantes 68, Zoheyr 68, Sarah Lady 63, Gordana 68, Ocean Black 63, Chasin Rosse 69½. 3200-nm-8-¾-1-½-9-¾-8-dal-¾ Wrocław, 10.05.26 (płoty) 28000 zł. Amelie Lips 66, Fast Devil 73, Pianistka 64, Soft Man 70, Viveko 68, Karak 69 , Tabasko 70, Księżna Monako 64, Son of Jameson 69 (koń nie ukończył gonitwy – zatrzymany; J. Odlozil). 3400-3’56,17; l. elast. (3.0); szy.-1¼-3-14-5½-15-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 2,
+   "horse": "Rontmartre",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(FR) wałach, gn., 4l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "M. Novák",
+   "weight": 69.0,
+   "n_starts": 10,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3200,
+     "pos": 2,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (płoty) Nagroda Mg Nawrot Bielany Wrocławskie. 28000 zł. Sigismundus Rex 69 , Rontmartre 69 (N. Galvasová), Maximiliano 69 , Lady Agnieszka 69, Cecille 69, Tupoljev 68. 3200-3’42,5; l. elast. (3.2); ¾-29-10-6-8"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3400,
+     "pos": 1,
+     "field": 10,
+     "text": "Wrocław, 06.09.26 (płoty) Nagroda Trigar. 28000 zł. Rontmartre 68 (M. Novák), Sigismundus Rex 69 , Pianistka 67, Aremis 67, Maximiliano 69 , Son of Jameson 70 , Marechal Desjy 69- koń nie ukończył gonitwy-zatrzymany, Kador 67 - Koń nie ukończył gonitwy, upadek jeźdźca. 3400-3’57,1; l. elast. (2.9); 11-7-4-19-szy."
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3600,
+     "pos": 2,
+     "field": 8,
+     "text": "Wrocław, 09.08.26 (płoty) 28000 zł. Pianistka 66, Rontmartre 67 (J. Bartoš), Poirot 69, Sigismundus Rex 69 , Ekwador 69, Tabasko 69, Fast Devil 71 - Koń pozostał na starcie. 3600-4’15,4; lekki (2.5); szy.-4½-1¼-9-14"
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 3,
+   "horse": "Elegant Lips",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(GER) klacz, kaszt., 6l.",
+   "stars": 3,
+   "trainer": "G. W. Wróblewski (CZE)",
+   "jockey": "R. Benš",
+   "weight": 67.0,
+   "n_starts": 1,
+   "days_since_last": 465.0,
+   "form": [
+    {
+     "pos": 2,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2025-08-03",
+     "track": "Drezno (DE)",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 2,
+     "field": 7,
+     "text": "Drezno (DE), 3.08.25 (III) 9000 €. Gem 52, Elegant Lips 59½ (J. Safar), No Mercy 59, Ireland Alexander 58½, Sword Heart 57½, Minor 60. 2000-2’07,9; 4-3-1¾-3¼-7"
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 4,
+   "horse": "Ironic",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(POL) wałach, gn., 4l.",
+   "stars": 3,
+   "trainer": "P. Pałczyński",
+   "jockey": "G. Volpe",
+   "weight": 67.0,
+   "n_starts": 12,
+   "days_since_last": 67.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-09-05",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 4,
+     "field": 10,
+     "text": "Warszawa, 05.09.26 (III) 19000 zł. Fortis Puella 56½, Gordon Start 61½, Mazovia Prince 54½, Ironic 56½ (S. Mura), Freccetta 54½, God of War 57, Victoria Grande 51, Szybki Carlos 58, Cyber Princess 53½. 2000-2’07,1; elast. (3.6); 3-1¾-4½-łeb-10-3½-kr. łeb-13"
+    },
+    {
+     "date": "2026-07-25",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 5,
+     "field": 11,
+     "text": "Warszawa, 25.07.26 (IV) 16000 zł. Cyber Princess 50, La Reverie 57, Miss Equus 56½, Zibi Dancer 55½, Ironic 60 (S. Mura), Ancient Power 61, Santo Cosmo 55½, Don Luigi 59, Szakal 56 - koń nie ukończył gonitwy, zatrzymany. 2000-2’07,2; elast. (3.8); 1½-1¼-łeb-¾-szy.-10-7"
+    },
+    {
+     "date": "2026-07-03",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 6,
+     "field": 7,
+     "text": "Warszawa, 03.07.26 (III) 19000 zł. Golden Hundred 57, Break In Your Eyes 60, Szakal 59, Fargesia 59, Gabana 58, Ironic 60 (S. Mura). 2400-2’32,4; l. elast. (3.0); 1¼-6-3½-1¼"
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 5,
+   "horse": "Winnie",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(GER) wałach, gn., 4l.",
+   "stars": 4,
+   "trainer": "V. Lempochnerová (CZE)",
+   "jockey": "J. Bartoš",
+   "weight": 68.0,
+   "n_starts": 4,
+   "days_since_last": 32.0,
+   "form": [
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-10",
+     "track": "Pardubice (CZE)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3400,
+     "pos": 6,
+     "field": 8,
+     "text": "Pardubice (CZE), 10.10.26 (płoty) Cena národního pivovaru Budějovický Budvar - Stříbrná trofej 110000 kč. Dżazman 65½, Burschi 66 , Night Pretender 66, Lord In Pink 63, Aremis 66, Winnie 63 (M. Novak mł.), Simeona 67. 3400-4’20,9; 6-dal.-12-3¼-dal.-2½"
+    },
+    {
+     "date": "2026-05-16",
+     "track": "Slusovice",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3200,
+     "pos": 1,
+     "field": 7,
+     "text": "Slusovice 16.05.26 (płoty) Cena společnosti AGA Vlachovice 2 65000 kč. Winnie 66 (J. Bartos), Lady agnieszka 67½, Pacesetter 69, Sarah Lady 65, Sambany 66½, Ocean Black 68½. 3200-3’42,5; 12-7-dal.-6-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 6,
+   "horse": "Karak",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(POL) wałach, gn., 7l.",
+   "stars": 3,
+   "trainer": "M. Borkowski",
+   "jockey": "Pe. Tůma",
+   "weight": 69.0,
+   "n_starts": 6,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3400,
+     "pos": 6,
+     "field": 9,
+     "text": "Wrocław, 18.10.26 (stipl) Gonitwa Masiniego - Nagroda Operatora Zakładów Wzajemnych Traf – Zakłady Wzajemne Sp. Z o.o.. 36000 zł. Reggaeton 71, Jadmir 71, Go Canada 68, Ramuntcho 69, Ekwador 68, Karak 67 (R. Benš), Smichoff 69, Marechal Desjy 70-koń nie ukończył gonitwy-zatrzymany. 3400-4’09,2; l. elast. (3.0); 5-1¼-16-6-7-11"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4800,
+     "pos": 5,
+     "field": 8,
+     "text": "Wrocław, 06.09.26 (stipl) Gonitwa Galeriusa - Nagroda Firmy Do Paliw. 36000 zł. Westminster Grey 68, Nitro 68, Go Canada 70, Turion 68, Karak 67 (R. Benš), Trurl 71 - Koń nie ukończył gonitwy, zatrzymany, Poirot 69- koń nie ukończył gonitwy -wyłamał. 4800-6’16,2; l. elast. (3.0); szy.-2-17-1¾"
+    },
+    {
+     "date": "2026-06-14",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 4,
+     "field": 10,
+     "text": "Wrocław, 14.06.26 (III) 15000 zł. Pianistka 57, Kakao Blue 58, Proletarius 59, Karak 58 (M. Wójcik), Szansonistka 56, High Hope 57, Tornero 58, Uzza 59, Major Force 60. 1907-1’59,4; l. elast. (3.0); 4½-6-6-5-1¼-8-6-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 7,
+   "horse": "Sigismundus Rex",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(IRE) wałach, s., 7l.",
+   "stars": 5,
+   "trainer": "P. Pałczyński",
+   "jockey": "P. Pałczyński",
+   "weight": 71.0,
+   "n_starts": 14,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3200,
+     "pos": 1,
+     "field": 7,
+     "text": "Wrocław, 18.10.26 (płoty) Nagroda Mg Nawrot Bielany Wrocławskie. 28000 zł. Sigismundus Rex 69 (E. Ohgren), Rontmartre 69 , Maximiliano 69 , Lady Agnieszka 69, Cecille 69, Tupoljev 68. 3200-3’42,5; l. elast. (3.2); ¾-dal.(29)-10-6-8"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3400,
+     "pos": 2,
+     "field": 10,
+     "text": "Wrocław, 06.09.26 (płoty) Nagroda Trigar. 28000 zł. Rontmartre 68 , Sigismundus Rex 69 (P. Pałczyński), Pianistka 67, Aremis 67, Maximiliano 69 , Son of Jameson 70 , Marechal Desjy 69, Kador 67 - Koń nie ukończył gonitwy, upadek jeźdźca. 3400-3’57,1; l. elast. (2.9); 11-7-4-19-szy."
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3600,
+     "pos": 4,
+     "field": 8,
+     "text": "Wrocław, 09.08.26 (płoty) 28000 zł. Pianistka 66, Rontmartre 67 , Poirot 69, Sigismundus Rex 69 (P. Pałczyński), Ekwador 69, Tabasko 69, Fast Devil 71 - Koń pozostał na starcie. 3600-4’15,4; lekki (2.5); szy.-4½-1¼-9-14"
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 8,
+   "horse": "Maximiliano",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(IRE) wałach, gn., 5l.",
+   "stars": 3,
+   "trainer": "Ł. Such",
+   "jockey": "O. Frąckowiak-Kucaj",
+   "weight": 69.0,
+   "n_starts": 5,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 5,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3200,
+     "pos": 3,
+     "field": 6,
+     "text": "Wrocław, 18.10.26 (płoty) Nagroda Mg Nawrot Bielany Wrocławskie. 28000 zł. Sigismundus Rex 69 , Rontmartre 69 , Maximiliano 69 (O. Frąckowiak-Kucaj), Lady Agnieszka 69, Cecille 69. 3200-3’42,5; l. elast. (3.2); ¾-29-10-6"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3400,
+     "pos": 4,
+     "field": 8,
+     "text": "Wrocław, 06.09.26 (płoty) Nagroda Trigar. 28000 zł. Rontmartre 68 , Sigismundus Rex 69 , Pianistka 67, Maximiliano 69 (O. Frąckowiak-Kucaj), Son of Jameson 70 , Kador 67 - Koń nie ukończył gonitwy, upadek jeźdźca. 3400-3’57,1; l. elast. (2.9); 11-7-19-szy."
+    },
+    {
+     "date": "2025-09-28",
+     "track": "Merano, (ITA)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3500,
+     "pos": null,
+     "field": 10,
+     "text": "Merano, (ITA) 28.09.25 (płoty) 66000 €. Billy Jango 67½, Bellodam 67½, Harlem Schuffle 67½, What About 67½, Cheeky Blimey 67½, Masked Price 67, Maximiliano 67½ (koń nie ukończył gonitwy -zatrzymany; M. Stromsky), Anatole 67½- koń nie ukończył gonitwy -upadek jeźdźca, Lakadame 67½- koń nie ukończył gonitwy -upadek jeźdźca. 3500-4’29,8; 4½-łeb-18-dal.-5½."
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 9,
+   "horse": "Paras",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(GER) wałach, kaszt., 4l.",
+   "stars": 3,
+   "trainer": "Pa. Tuma (CZE)",
+   "jockey": "A. N. Sassoli",
+   "weight": 67.0,
+   "n_starts": 4,
+   "days_since_last": 416.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2025-09-21",
+     "track": "Bratysława (SVK)",
+     "category": "L",
+     "discipline": "flat",
+     "distance": 2800,
+     "pos": 5,
+     "field": 9,
+     "text": "Bratysława (SVK), 21.09.25 (L) Slovenský St. Leger Drag Consulting s.r.o. 25000 €. Torin 58, Sainte Victoire 56½, Bella Mimi 56½, Diapra 56½, Paras 58 (J. Palik), Gran Crime 58, Kracken 58, Uno Top 58. 2800-3’00,3; ½-½-2¼-¾-8-2½-12"
+    },
+    {
+     "date": "2025-08-10",
+     "track": "Bratysława (SVK)",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 1,
+     "field": 7,
+     "text": "Bratysława (SVK), 10.08.25 (III) Hendikep Vaduala 3000 €. Paras 56½ (J. Verner), Victory Star 55½, Bathalola 63 , Kazamir 59, Impresario 66½, Uno Top 57. 2400-2’39,2; nos-kr.łeb-2-2-5"
+    },
+    {
+     "date": "2025-07-06",
+     "track": "Karlovy Vary (CZE)",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 1,
+     "field": 10,
+     "text": "Karlovy Vary (CZE), 6.07.25 (III) 70000 kč. Paras 57 (J. Verner), Rexeek 57, Jesse Grey 59, Dandrope 59, Percyna 57½, Rabbit Ghaiyyath 58, Music Debelair 57½, Sir Edward 56, Blue Galia 52. 2000-2’06,3; szy.-9-2½-łeb-3¼-½-dal.-4½"
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 10,
+   "horse": "Zamach",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(POL) wałach, gn., 4l.",
+   "stars": 3,
+   "trainer": "J. Nováková (CZE)",
+   "jockey": "O. Velek",
+   "weight": 67.0,
+   "n_starts": 11,
+   "days_since_last": 26.0,
+   "form": [
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 7,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-16",
+     "track": "Merano (ITA)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3000,
+     "pos": 3,
+     "field": 7,
+     "text": "Merano (ITA), 16.10.26 (płoty) PREMIO AL BUSTAN 12100 €. Rezzano 68, Io Ti Racconto 70, Zamach 73 (G. Volpe), Alazena 68, Balayaged 67, Belle Etincelle 72-koń nie ukończył gonitwy-zatrzymany. 3000-3’37,2; 3½-13-¾-szy."
+    },
+    {
+     "date": "2026-09-12",
+     "track": "Slusovice (CZE)",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2200,
+     "pos": 6,
+     "field": 11,
+     "text": "Slusovice (CZE), 12.09.26 (IV) Cena stáje Jana Demeleho 50000 kč. Amra 54½, Le Conquerant 56, Witcher Of Lips 59½, Royal Rose 57, Fascing Rock 55, Zamach 56 (N. Galvasova), Joe Black 58½, Nadeje Rak 56, Nathor 52, Rabbit Mukhadram 58½. 2200-2’23,0; 3-łeb-3½-2¾-7-2¼-½-14-6"
+    },
+    {
+     "date": "2026-08-15",
+     "track": "Merano (ITA)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3300,
+     "pos": null,
+     "field": 7,
+     "text": "Merano (ITA), 15.08.26 (płoty) PREMIO RISTORANTE ROESSL RABLA 19800 €. Watergate 65, Arizona Dreaming 66½, Dżazman 66½, April Moon 66½, Stellina Rose 66½- koń nie ukończył gonitwy-zatrzymany, Zamach 66 (D. Columbu)- koń nie ukończył gonitwy-zatrzymany. 3300-4’08,8; 7-2-2½"
+    }
+   ]
+  },
+  {
+   "race_no": 4,
+   "number": 11,
+   "horse": "Bockel",
+   "finish_pos": null,
+   "status": "non-runner",
+   "info": "(FR) wałach, c. gn., 5l.",
+   "stars": 3,
+   "trainer": "Pa. Tuma (CZE)",
+   "jockey": "T. Polesná",
+   "weight": 69.0,
+   "n_starts": 10,
+   "days_since_last": 25.0,
+   "form": [
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-17",
+     "track": "Most (CZE)",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2200,
+     "pos": 11,
+     "field": 13,
+     "text": "Most (CZE), 17.10.26 (IV) Cena Hipodromu Most 60000 kč. Khal Gino 62, Reichenberg 59, Upper Side Gold 61½, Wesna 55½, Josephina Grey 58, Patriot 53, Dariella 51½, Tented Camp 55½, Josh 53, Maroun 54, Bockel 59 (S. Bodlakova), Varimingo 56½. 2200-2’22,3; ¾-łeb-kr.łeb-1½-łeb w łeb-¾-1-łeb-¾-1¾-10"
+    },
+    {
+     "date": "2026-09-20",
+     "track": "Bratysława (SVK)",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 3,
+     "field": 9,
+     "text": "Bratysława (SVK), 20.09.26 (IV) Cena Mooreen 2200 €. Oberon Spirit 52, Holy Way 58½, Bockel 59½ , Wenceslas 54½, Bellaa 53, Duplex 54, Ultranova 54, Zachcianka 53. 2000-2’10,7; ¾-szy.-6-5-16-2-dal."
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Praga (CZE)",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 4,
+     "field": 12,
+     "text": "Praga (CZE), 6.09.26 (III) CENA LOTERIE MEGAMAXA 90000 kč. Le Manhattan 58½, Clara Barton 58½, Square Garibaldi 53½, Bockel 57 (S. Bodlakova), Voila Christine 62, Epic Pass 62, Summer In Pink 57, Silver Trigger 59½, Magic Diamond 55, Adal Hit 55½, Iron Margot 51. 1600-1’38,4; ½-1¾-3½-1½-łeb-2¾-½-½-½-10"
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 1,
+   "horse": "Alihandro",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(FR) ogier, gn., 3l.",
+   "stars": 3,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Dogdurbek Uulu",
+   "weight": 60.0,
+   "n_starts": 7,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 4,
+     "field": 10,
+     "text": "Wrocław, 18.10.26 (III) Nagroda Lotto. 19000 zł. Voila Christine 55½, Summer Gold 56, Kakao Blue 58½, Alihandro 52 (K. Kamińska), So Ellmar 55, Akurat 60, Dacinni 56½, Shevooha 53½, Dream Big 56 - Zwolniony z dyspozycji sędziego startera. 1600-1’40,2; l. elast. (3.2); 2½-½-4-1¼-3-4½-19"
+    },
+    {
+     "date": "2026-09-27",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 5,
+     "field": 13,
+     "text": "Warszawa, 27.09.26 (IV) Women Power Series – Finał. 16000 zł. Belarda 56, Faster Than Rocket 58, Jasminum 53, La Frenchie 55, Alihandro 54 (A. Stadnicka), Vargas 54, Cendya 55, Bombay Szafir 56, Autobiografia 55, Princess Pola 56, Smokey Jam 54, Sekret 58 . 1400-1’26,9; elast. (3.9); 3½-3½-kr. łeb-1¾-1¾-2½-½-1¾-8-5-dal"
+    },
+    {
+     "date": "2026-09-05",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 7,
+     "field": 11,
+     "text": "Warszawa, 05.09.26 (IV) 16000 zł. Space Beauty 56, Lord Bridgerton 59, Adelajde 57, Stellarbite 57, Lion of Venice 57, Sansara Rym 57, Alihandro 59 (K. Mazur), Seric 57, Clara Vis 57, Black Again 55½. 2000-2’11,9; elast. (3.6); 1-½-2-3½-szy.-2½-łeb-¾-2"
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 2,
+   "horse": "Volumen",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(IRE) ogier, gn., 3l.",
+   "stars": 3,
+   "trainer": "P. Pałczyński",
+   "jockey": "A. Turgaev",
+   "weight": 60.0,
+   "n_starts": 8,
+   "days_since_last": 11.0,
+   "form": [
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-31",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1300,
+     "pos": 8,
+     "field": 11,
+     "text": "Warszawa, 31.10.26 (IV) 16000 zł. Limonczelo 61½, Non Ducor Duco 57, Fugaz 58, Seric 55½, Special Moment 55½, Don Luigi 58½, Gryffin Dor 52½, Volumen 56½ (A. Burakiewicz), Princess Pola 57 - koń pozostał na starcie, Vargas 60 - koń nie ukończył gonitwy - upadek konia z jeźdźcem. 1300-1’24,2; m. elast. (4.3); 7-szy.-1¾-¾-½-3½-szy."
+    },
+    {
+     "date": "2026-06-14",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 5,
+     "field": 8,
+     "text": "Wrocław, 14.06.26 (III) 15000 zł. Shevooha 56, Black Flash 57 , Totus Kr 59, Terranova 56, Volumen 59 (M. Kierzkowska), Keep It Better 58, Antybiotyk 58. 1600-1’42,4; l. elast. (3.0); 3-6-1¾-nos-dal.-3"
+    },
+    {
+     "date": "2026-05-01",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 4,
+     "field": 8,
+     "text": "Wrocław, 01.05.26 (III) 19000 zł. Darfur 59, Nouki 57, Umnieczyuciebie 56, Volumen 59 (T. Kumarbek Uulu), Karakal 57, Marley 59, Even better 57. 1907-1’58,10; l. elast. (2.7); 1½-11-2½-4-½-dal.;"
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 3,
+   "horse": "Milson",
+   "finish_pos": null,
+   "status": "non-runner",
+   "info": "(IRE) ogier, gn., 3l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Mazur",
+   "weight": 59.0,
+   "n_starts": 11,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 6,
+     "field": 14,
+     "text": "Wrocław, 18.10.26 (IV) Nagroda Portu Lotniczego Wrocław. 16000 zł. Stavraetos 60, Vi Et Armis 58, Pure Fiction 57, Sunny Side 54 , Black Flash 58 , Milson 56 (S. Urmatbek Uulu), Szansonistka 55, Tornero 56 , Drivt 60, Igraszka 57, Chiron 58 , Daisy Dream 58, Dartagnan 55 - Zwolniony z dyspozycji sędziego startera. 1907-2’03,9; l. elast. (3.2); 1¾-łeb-½-¾-1¾-3-12-1¼-1¼-13-4½"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 3,
+     "field": 8,
+     "text": "Wrocław, 04.10.26 (IV) 13000 zł. Karakal 58, Pure Fiction 59, Milson 59 (K. Suleymanova), Black Flash 57 , Notabar 58, Endorfina 55, Avynn 58. 1907-2’05,9; l. elast. (3.1); szyja-5½-10-4½-3-73"
+    },
+    {
+     "date": "2026-09-26",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 6,
+     "field": 16,
+     "text": "Warszawa, 26.09.26 (IV) 16000 zł. Turandot 60½, Stellarbite 59½, Korynt 61, Gro 60½, Special Moment 61½, Milson 62 (S. Urmatbek Uulu), Madeira 57, Rue Gracieuse 61½, Umnieczyuciebie 59½, Feline 51½, Sansara Rym 57, Assemble The Army 57½, De Tale 50½, Black Again 57½, Gryffin Dor 57. 1600-1’42,7; elast. (4.0); ½-1-½-½-łeb-3½-1¾-½-łeb-½-2½-1¼-2½-¾"
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 4,
+   "horse": "Sekret",
+   "finish_pos": 7.0,
+   "status": "ran",
+   "info": "(POL) ogier, gn., 4l.",
+   "stars": 1,
+   "trainer": "K. Rogowski",
+   "jockey": "M. Zholchubekov",
+   "weight": 60.0,
+   "n_starts": 4,
+   "days_since_last": 17.0,
+   "form": [
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 12,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-25",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 9,
+     "field": 11,
+     "text": "Warszawa, 25.10.26 (IV) 16000 zł. La Reverie 56, Cendya 56, Monn Zabeel 54, Autobiografia 56, Octola 60, Racing Green 60, High Court 58, Almengold 58, Sekret 60 (K. Mazur), Kreon 57. 1600-1’45,1; m. elast. (4.4); ¾-3-3½-1½-¾-4½-dal.-dal.-dal."
+    },
+    {
+     "date": "2026-09-27",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 12,
+     "field": 13,
+     "text": "Warszawa, 27.09.26 (IV) Women Power Series – Finał. 16000 zł. Belarda 56, Faster Than Rocket 58, Jasminum 53, La Frenchie 55, Alihandro 54 , Vargas 54, Cendya 55, Bombay Szafir 56, Autobiografia 55, Princess Pola 56, Smokey Jam 54, Sekret 58 (A. Goździk). 1400-1’26,9; elast. (3.9); 3½-3½-kr. łeb-1¾-1¾-2½-½-1¾-8-5-dal"
+    },
+    {
+     "date": "2026-09-12",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1400,
+     "pos": 7,
+     "field": 8,
+     "text": "Warszawa, 12.09.26 (IV) 16000 zł. Hugo De Boss 63, Mavr 63, Noire Desire 62, Limonczello 60, Caresser 60, Fugaz 60, Sekret 58 (S. Urmatbek Uulu). 1400-1’27,3; elast. (3.7); 1½-2-1¼-5-½-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 5,
+   "horse": "Black Flash",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(GB) ogier, gn., 3l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Kamińska",
+   "weight": 60.0,
+   "n_starts": 11,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 5,
+     "field": 14,
+     "text": "Wrocław, 18.10.26 (IV) Nagroda Portu Lotniczego Wrocław. 16000 zł. Stavraetos 60, Vi Et Armis 58, Pure Fiction 57, Sunny Side 54 , Black Flash 58 (K. Kamińska), Milson 56 , Szansonistka 55, Tornero 56 , Drivt 60, Igraszka 57, Chiron 58 , Daisy Dream 58, Dartagnan 55 - Zwolniony z dyspozycji sędziego startera. 1907-2’03,9; l. elast. (3.2); 1¾-łeb-½-¾-1¾-3-12-1¼-1¼-13-4½"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 4,
+     "field": 8,
+     "text": "Wrocław, 04.10.26 (IV) 13000 zł. Karakal 58, Pure Fiction 59, Milson 59 , Black Flash 57 (M. Wójcik), Notabar 58, Endorfina 55, Avynn 58. 1907-2’05,9; l. elast. (3.1); szyja-5½-10-4½-3-73"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 3,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (IV) 13000 zł. Marley 58, Karakal 58, Black Flash 57 (M. Wójcik), Totus Kr 58, Thunder Storm 58, Antybiotyk 59. 1600-1’41,9; l. elast. (3.1); 5-3½-2½-½-18"
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 6,
+   "horse": "Chiron",
+   "finish_pos": 6.0,
+   "status": "ran",
+   "info": "(FR) ogier, gn., 3l.",
+   "stars": 2,
+   "trainer": "Ł. Such",
+   "jockey": "K. Mazur",
+   "weight": 60.0,
+   "n_starts": 4,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 11,
+     "field": 26,
+     "text": "Wrocław, 18.10.26 (IV) Nagroda Portu Lotniczego Wrocław. 16000 zł. Stavraetos 60, Vi Et Armis 58, Pure Fiction 57, Sunny Side 54 , Black Flash 58 , Milson 56 , Szansonistka 55, Tornero 56 , Drivt 60, Igraszka 57, Chiron 58 (B. Kalysbek Uulu), Daisy Dream 58, Dartagnan 55 - Zwolniony z dyspozycji sędziego startera. 1907-2’03,9; l. elast. (3.2); 1¾-łeb-½-¾-1¾-3-12-1¼-1¼-13-4½ Clairefontaine (FRA), 21.08.26 PX CONF. CHEVALIERS PONT EVEQUE/FINS GOUSTIERS PRE-BOCAGE (PX MISTI) 20100 €. Daliasir 55½, Kinesis 58, Citoyen 58, Micocoulier Street 58, On The Double 58, Smolar 55½, Neptune Du Hutrel 56, Zafes 58, Borsalino 58, Jean Claude 55½, Chiron 58 (B. Marie). 2400-2’38,2; łeb-6½-6½-1¼-6½-13-½-szy.-dal.-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 7,
+   "horse": "Tornero",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(GB) wałach, s., 4l.",
+   "stars": 4,
+   "trainer": "M. Stanisławska",
+   "jockey": "S. Mura",
+   "weight": 61.0,
+   "n_starts": 13,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 8,
+     "field": 14,
+     "text": "Wrocław, 18.10.26 (IV) Nagroda Portu Lotniczego Wrocław. 16000 zł. Stavraetos 60, Vi Et Armis 58, Pure Fiction 57, Sunny Side 54 , Black Flash 58 , Milson 56 , Szansonistka 55, Tornero 56 (Z. Mosoń), Drivt 60, Igraszka 57, Chiron 58 , Daisy Dream 58, Dartagnan 55 - Zwolniony z dyspozycji sędziego startera. 1907-2’03,9; l. elast. (3.2); 1¾-łeb-½-¾-1¾-3-12-1¼-1¼-4½-13"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 2,
+     "field": 8,
+     "text": "Wrocław, 04.10.26 (IV) 13000 zł. Viveko 60, Tornero 59 (Z. Mosoń), Irish Kiss 59, Szansonistka 56, Drivt 59, Sunny Side 57 , Lay Low 60. 1600-1’40,4; l. elast. (3.1); 2½-4½-6-nos-3½-10"
+    },
+    {
+     "date": "2026-07-11",
+     "track": "Sopot",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1200,
+     "pos": 6,
+     "field": 9,
+     "text": "Sopot, 11.07.26 (IV) 12400 zł. Marvelous Stam 63, El Corazone 63, Maynard 63, La Frenchie 58, Belarda 55, Tornero 60 (S. Abaev), Sonadoor 59, Princess Pola 57. 1200-1’10,4; lekki (2.1); 1¼-5½-1¼-3½-¾-¾-3½"
+    }
+   ]
+  },
+  {
+   "race_no": 5,
+   "number": 8,
+   "horse": "Sunny Side",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 5l.",
+   "stars": 4,
+   "trainer": "Ł. Such",
+   "jockey": "B. Kalysbek Uulu",
+   "weight": 59.0,
+   "n_starts": 18,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 4,
+     "field": 14,
+     "text": "Wrocław, 18.10.26 (IV) Nagroda Portu Lotniczego Wrocław. 16000 zł. Stavraetos 60, Vi Et Armis 58, Pure Fiction 57, Sunny Side 54 (A. Murawska), Black Flash 58 , Milson 56 , Szansonistka 55, Tornero 56 , Drivt 60, Igraszka 57, Chiron 58 , Daisy Dream 58, Dartagnan 55 - Zwolniony z dyspozycji sędziego startera. 1907-2’03,9; l. elast. (3.2); 1¾-łeb-½-¾-1¾-3-12-1¼-1¼-4½-13"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 6,
+     "field": 8,
+     "text": "Wrocław, 04.10.26 (IV) 13000 zł. Viveko 60, Tornero 59 , Irish Kiss 59, Szansonistka 56, Drivt 59, Sunny Side 57 (A. Handke), Lay Low 60. 1600-1’40,4; l. elast. (3.1); 2½-4½-6-nos-3½-10"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 4,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (IV) 13000 zł. Bazuka 57, Neve 57, Szansonistka 56, Sunny Side 57 (A. Murawska), Manitu 59, Drivt 59. 1907-2’03,7; l. elast. (3.1); 1¼-4-2-9-21"
+    }
+   ]
+  },
+  {
+   "race_no": 6,
+   "number": 1,
+   "horse": "Prince Dior",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(IRE) wałach, gn., 4l.",
+   "stars": 4,
+   "trainer": "Z. Seménka (CZE)",
+   "jockey": "M. Novák mł.",
+   "weight": 67.0,
+   "n_starts": 8,
+   "days_since_last": 14.0,
+   "form": [
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-28",
+     "track": "Slusovice (CZE)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3200,
+     "pos": 4,
+     "field": 6,
+     "text": "Slusovice (CZE), 28.10.26 (płoty) 235000 kč. Dżazman 69, Billy Jango 70, Burschi 70, Prince Dior 69 (M. Novak mł.), Moonraker Chic 70. 3200-3’40,7; ¾-1¼-10-14"
+    },
+    {
+     "date": "2026-09-12",
+     "track": "Slusovice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3800,
+     "pos": null,
+     "field": 10,
+     "text": "Slusovice (CZE), 12.09.26 (stipl) 65000 kč. Joly Jil 67, Nic Absolu 64, Meracator 70, Jubilee Rock 70, Rennar 68, Prince Dior (J. Faltejsek), Paradise Rose 68, Wolfram 63, Gordana 65, Dantawi 66. 3800-4’34,4; 1-3½-6-3¼-łeb-2½-dal.-6-¾."
+    },
+    {
+     "date": "2026-08-01",
+     "track": "Pardubice (CZE)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3400,
+     "pos": 1,
+     "field": 9,
+     "text": "Pardubice (CZE), 1.08.26 (płoty) 65000 kč. Prince Dior 63 (M. Novak mł.), Herve Du Seuil 69, Jukebox Symphony 66, Live Each Day 65, Camelot 64, Igor 68, Lovely Olivia 67, Aylin 67-koń nie ukończył gonitwy-zatrzymany. 3400-4’06,5; 2¼-1¼-2-2¼-14-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 6,
+   "number": 2,
+   "horse": "Walkina Parke",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(IRE) klacz, gn., 4l.",
+   "stars": 3,
+   "trainer": "J. Nováková (CZE)",
+   "jockey": "A. N. Sassoli",
+   "weight": 64.0,
+   "n_starts": 1,
+   "days_since_last": 26.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-16",
+     "track": "Merano (ITA)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3300,
+     "pos": 6,
+     "field": 8,
+     "text": "Merano (ITA), 16.10.26 (płoty) 15000 €. Combat Strategy 66, Sopran Eagle 70, Live Each Day 66, Hashtagnotions 64, Prestino 68, Walkina Parke 66 (G. Volpe), Hakuba 64- koń nie ukończył gonitwy -upadek konia z jeźdźcem. 3300-4’09,6; 2¼-6-½-dal.-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 6,
+   "number": 3,
+   "horse": "Jurorka",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 4l.",
+   "stars": 5,
+   "trainer": "P. Pałczyński",
+   "jockey": "P. Pałczyński",
+   "weight": 69.0,
+   "n_starts": 13,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4000,
+     "pos": 2,
+     "field": 8,
+     "text": "Wrocław, 18.10.26 (stipl) Nagroda Marszałka Województwa Dolnośląskiego. 80000 zł. Irpień 68, Jurorka 67 (P. Pałczyński), Soft Man 68 , Pan Moon 69, Angel Cross 65, Księżna Monako 65 - Koń zatrzymany, Kandarini 65 - Koń zatrzymany. 4000-4’47,5; l. elast. (3.0); 15-2-17-1½"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3800,
+     "pos": 1,
+     "field": 7,
+     "text": "Wrocław, 06.09.26 (stipl) Gonitwa Jape’a - Wyścig Po Złoto Z Tavex. 36000 zł. Jurorka 67 (P. Pałczyński), Pan Moon 69, Angel Cross 66, Kraina Marzeń 66, Księżna Monako 64, Soft Man 68 - Koń zwolniony z dyspozycji sędziego startera. 3800-4’50,2; l. elast. (3.0); 1¾-5-20-8"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3600,
+     "pos": 4,
+     "field": 9,
+     "text": "Wrocław, 09.08.26 (płoty) 28000 zł. Boitdanssonblanc 71, Masked Price 68, Rayden Dubai 69, Jurorka 67 (P. Pałczyński), Bazuka 66, Księżna Monako 64, Romantic Tale 67, Drivt 66½ - Koń nie ukończył gonitwy - zatrzymany. 3600-4’08,5; lekki (2.5); 4-6-1¾-6-19-7"
+    }
+   ]
+  },
+  {
+   "race_no": 6,
+   "number": 4,
+   "horse": "Soft Man",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(FR) wałach, gn., 4l.",
+   "stars": 5,
+   "trainer": "M. Borkowski",
+   "jockey": "M. Novák",
+   "weight": 70.0,
+   "n_starts": 11,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 7,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4000,
+     "pos": 3,
+     "field": 8,
+     "text": "Wrocław, 18.10.26 (stipl) Nagroda Marszałka Województwa Dolnośląskiego. 80000 zł. Irpień 68, Jurorka 67 , Soft Man 68 (M. Novák), Pan Moon 69, Angel Cross 65, Księżna Monako 65 - Koń zatrzymany, Kandarini 65 - Koń zatrzymany. 4000-4’47,5; l. elast. (3.0); 15-2-17-1½"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3800,
+     "pos": null,
+     "field": 7,
+     "text": "Wrocław, 06.09.26 (stipl) Gonitwa Jape’a - Wyścig Po Złoto Z Tavex. 36000 zł. Jurorka 67 , Pan Moon 69, Angel Cross 66, Kraina Marzeń 66, Księżna Monako 64, Soft Man 68 (Koń zwolniony z dyspozycji sędziego startera.; M. Novák). 3800-4’50,2; l. elast. (3.0); 1¾-5-20-8"
+    },
+    {
+     "date": "2026-06-04",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3800,
+     "pos": 1,
+     "field": 8,
+     "text": "Wrocław, 04.06.26 (stipl) Nagroda Majora Jerzego Zaniewskiego. 36000 zł. Soft Man 68 (M. Novák), Jurorka 66 , Irpień 67, Bazuka 66, Pan Moon 71, Kandarini 64 , Excuse Hill 63- koń zatrzymany. 3800-4’37,5; l. elast. (2.7); 1¼-2-dal.-2-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 6,
+   "number": 5,
+   "horse": "Drivt",
+   "finish_pos": null,
+   "status": "non-runner",
+   "info": "(POL) ogier, gn., 4l.",
+   "stars": 3,
+   "trainer": "K. Rogowski",
+   "jockey": "P. Peprna",
+   "weight": 65.0,
+   "n_starts": 9,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 9,
+     "field": 15,
+     "text": "Wrocław, 18.10.26 (IV) Nagroda Portu Lotniczego Wrocław 16000 zł. Stavraetos 60, Vi Et Armis 58, Pure Fiction 57, Sunny Side 54, Black Flash 58, Milson 56, Szansonistka 55, Tornero 56, Drivt 60 (M. Kryszyłowicz), Igraszka 57, Chiron 58, Daisy Dream 58, D’artagnan 55 – koń zwolniony z dyspozycji sędziego startera. 1907-2’03,9; l.elast.(3,2); 1¾-łeb-½-¾-1¾-3-12-1¼-4½-13"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 5,
+     "field": 8,
+     "text": "Wrocław, 04.10.26 (IV) 13000 zł. Viveko 60, Tornero 59, Irish Kiss 59, Szansonistka 56, Drivt 59 (A. Goździk), Sunny Side 57, Lay Low 60. 1600-1’40,4; l. elast. (3.1); 2½-4½-6-nos-3½-10"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 6,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (IV) 13000 zł. Bazuka 57, Neve 57, Szansonistka 56, Sunny Side 57, Manitu 59, Drivt 59 (S. Bakiev). 1907-2’03,7; l. elast. (3.1); 1¼-4-2-9-21"
+    }
+   ]
+  },
+  {
+   "race_no": 6,
+   "number": 6,
+   "horse": "Kandarini",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(IRE) klacz, s., 4l.",
+   "stars": 3,
+   "trainer": "K. Rogowski",
+   "jockey": "R. Benš",
+   "weight": 65.0,
+   "n_starts": 7,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4000,
+     "pos": 7,
+     "field": 8,
+     "text": "Wrocław, 18.10.26 (stipl) Nagroda Marszałka Województwa Dolnośląskiego. 80000 zł. Irpień 68, Jurorka 67 , Soft Man 68 , Pan Moon 69, Angel Cross 65, Księżna Monako 65 - Koń zatrzymany, Kandarini 65 (Koń zatrzymany; J. Mach). 4000-4’47,5; l. elast. (3.0); 15-2-17-1½"
+    },
+    {
+     "date": "2026-08-15",
+     "track": "Pardubice (CZE)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3400,
+     "pos": 7,
+     "field": 9,
+     "text": "Pardubice (CZE), 15.08.26 (płoty) Cena amateru Fegentri - Memorial Josefa Jančara. 75000 Kč. Burschi 68, Little Larose 66½, Pascala 69, Nicaron 69½, Jablonj 68, Antinori 65½, Kandarini 63½ (am. E. Bakos), Kornelius 68-koń nie ukończył gonitwy-zatrzymany. 3400-04’02,26; (3.5); 6-8-3-dal.-dal.-dal."
+    },
+    {
+     "date": "2026-07-06",
+     "track": "Lysá nad Labem (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3700,
+     "pos": 4,
+     "field": 8,
+     "text": "Lysá nad Labem (CZE), 06.07.26 (stipl). 40 000 Kč. Nicaron 68, Westminster Star 68½, Dancing Light 68, Kandarini 65 (R. Benš), Cassydor 65, Oriental Power 66-koń nie ukończył gonitwy-upadek konia z jeźdźcem, Prince Of Lyra 68½-koń nie ukończył gonitwy-zatrzymany. 3700-4’56,5; (4.3); 3¼-2¾-2-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 6,
+   "number": 7,
+   "horse": "Guapa De Ceres",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(FR) klacz, gn., 4l.",
+   "stars": 4,
+   "trainer": "J. Vána mł. (CZE)",
+   "jockey": "O. Velek",
+   "weight": 66.0,
+   "n_starts": 9,
+   "days_since_last": 12.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-30",
+     "track": "Merano (ITA)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3300,
+     "pos": null,
+     "field": 13,
+     "text": "Merano (ITA), 30.10.26 (płoty) 15000 €. Night Stalker 70, Base Blu 64, Supaspecialawesome 69, Un Beso 63, What About 73, Ethiopian Sister 67, El Bulli 70, Sea Liner 66, Country Comfort 66, Troubadour 70- koń nie ukończył gonitwy – zatrzymany, Decisif 63- koń nie ukończył gonitwy – zatrzymany, Guapa De Ceres 63 (L. Neprasova) - koń nie ukończył gonitwy – zatrzymany. 3300-4’14,0; 2¾-11-1¼-6-4¼-4½-¾-dal."
+    },
+    {
+     "date": "2026-08-30",
+     "track": "Merano (ITA)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3800,
+     "pos": 5,
+     "field": 8,
+     "text": "Merano (ITA), 30.08.26 (stipl) 33000 €. Moment De Grace 66½, Troubadour 66½, Saint Patrice 66½, Irpień 66½, Guapa De Ceres 66½ (G. Vople), Decisif 66½- koń nie ukończył gonitwy – zatrzymany, Country Comfort 66 koń nie ukończył gonitwy – zatrzymany- koń nie ukończył gonitwy-upadek konia z jeźdźcem. 3800-5’02,9; szy.-3¼-dal.-szy."
+    },
+    {
+     "date": "2026-07-25",
+     "track": "Merano",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3300,
+     "pos": 4,
+     "field": 8,
+     "text": "Merano 25.07.26 (płoty) 16500 €. Rexeek 66½, April Moon 67½, Base Blu 64½, Guapa De Ceres 67 (J. Kratochvil), Pontbriand 64, Balayaged 64- koń nie ukończył gonitwy – zatrzymany, Rezzano 65- koń nie ukończył gonitwy-upadek konia z jeźdźcem. 3300-4’03,3; 1½-2¼-6-2½"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 1,
+   "horse": "Claycastle",
+   "finish_pos": 7.0,
+   "status": "ran",
+   "info": "(IRE) klacz, kaszt., 6l.",
+   "stars": 3,
+   "trainer": "K. Dynarowska",
+   "jockey": "Z. Mosoń",
+   "weight": 58.0,
+   "n_starts": 14,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 4,
+     "field": 9,
+     "text": "Wrocław, 04.10.26 (III) Gonitwa O Puchar Prędkości Moico. 19000 zł. Rysiek 55, Kizil 60 , Isera 55 , Claycastle 56 (Z. Mosoń), Umań 60½ , Tequila Shot 59 , Igraszka 52 , Targoszyn 52. 2400-2’36,9; l. elast. (3.1); ½-2-5-1¼-3-15-¾"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 7,
+     "field": 10,
+     "text": "Wrocław, 13.09.26 (III) Nagroda Lotto. 19000 zł. Akurat 60, Dacinni 54, Mr Nunek 62, Tomiris 61½, Freccetta 52, Havier 52, Claycastle 59 (K. Suleymanova), Tequila Shot 61 , Dream Big 52 - Zwolniony z dyspozycji sędziego startera. 1600-1’39,7; l. elast. (3.1); 1¼-1¼-nos-1¾-¾-8-5"
+    },
+    {
+     "date": "2026-08-30",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 7,
+     "field": 12,
+     "text": "Warszawa, 30.08.26 (IV) 16000 zł. Dynamo Blues 61, Intonacja 59, Johnny Double 61, Rue Boutebrie 59, Invencja 59, Kaper 61, Claycastle 59 (Z. Mosoń), So Ellmar 61, Chantico 61, Quibou 61, Irish Kiss 60 . 2000-2’07,2; elast. (3.8); łeb-1¾-¾-szy.-½-5-½-4½-8-18"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 2,
+   "horse": "Irish Kiss",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(IRE) wałach, gn., 4l.",
+   "stars": 4,
+   "trainer": "P. Pałczyński",
+   "jockey": "A. Burakiewicz",
+   "weight": 53.0,
+   "n_starts": 4,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 3,
+     "field": 8,
+     "text": "Wrocław, 04.10.26 (IV) 13000 zł. Viveko 60, Tornero 59, Irish Kiss 59 (A. Dąbrowska), Szansonistka 56, Drivt 59, Sunny Side 57, Lay Low 60. 1600-1’40,4; l. elast. (3.1); 2½-4½-6-nos-3½-10"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 2,
+     "field": 8,
+     "text": "Wrocław, 13.09.26 (IV) 16000 zł. Isera 58 , Irish Kiss 52 (A. Dąbrowska), Rysiek 58, Atlantic Diamond 59½, Milson 61, Maynard 60½, Targoszyn 52. 1907-2’01,6; l. elast. (3.1); 1-¾-9-3½-7-11"
+    },
+    {
+     "date": "2026-08-30",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 11,
+     "field": 12,
+     "text": "Warszawa, 30.08.26 (IV) 16000 zł. Dynamo Blues 61, Intonacja 59, Johnny Double 61, Rue Boutebrie 59, Invencja 59, Kaper 61, Claycastle 59 , So Ellmar 61, Chantico 61, Quibou 61, Irish Kiss 60 (B. Kalysbek Uulu). 2000-2’07,2; elast. (3.8); łeb-1¾-¾-szy.-½-5-½-4½-8-18"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 3,
+   "horse": "Marley",
+   "finish_pos": 8.0,
+   "status": "ran",
+   "info": "(FR) wałach, gn., 3l.",
+   "stars": 3,
+   "trainer": "M. Stanisławska",
+   "jockey": "M. Chromczak",
+   "weight": 53.0,
+   "n_starts": 6,
+   "days_since_last": 25.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-17",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1800,
+     "pos": 6,
+     "field": 12,
+     "text": "Warszawa, 17.10.26 (III) Gonitwa Uczniowska (16). 19000 zł. Golden Blaze 55, Hugo De Boss 59, Rue Boutebrie 57, Johnny Double 59, Freccetta 59, Marley 57 (Z. Mosoń), Gaston Great 60, Mr Nunek 59, Nympha 56, Umnieczyuciebie 56 , Belarda 58. 1800-1’57,1; elast. (4.0); ½-½-szy.-szy.-¾-3-4½-łeb-kr. łeb-½"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 1,
+     "field": 7,
+     "text": "Wrocław, 13.09.26 (IV) 13000 zł. Marley 58 (Z. Mosoń), Karakal 58, Black Flash 57, Totus Kr 58, Thunder Storm 58, Antybiotyk 59. 1600-1’41,9; l. elast. (3.1); 5-3½-2½-½-18"
+    },
+    {
+     "date": "2026-05-01",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 6,
+     "field": 8,
+     "text": "Wrocław, 01.05.26 (III) 19000 zł. Darfur 59, Nouki 57, Umnieczyuciebie 56 , Volumen 59, Karakal 57, Marley 59 (S. Abaev), Even better 57. 1907-1’58,10; l. elast. (2.7); 1½-11-2½-4-½-dal.(24);"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 4,
+   "horse": "Tequila Shot",
+   "finish_pos": 10.0,
+   "status": "ran",
+   "info": "(FR) wałach, gn., 4l.",
+   "stars": 3,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Kamińska",
+   "weight": 60.5,
+   "n_starts": 14,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 11,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 6,
+     "field": 9,
+     "text": "Wrocław, 04.10.26 (III) Gonitwa O Puchar Prędkości Moico. 19000 zł. Rysiek 55, Kizil 60 , Isera 55 , Claycastle 56 , Umań 60½ , Tequila Shot 59 (K. Grzybowski), Igraszka 52 , Targoszyn 52. 2400-2’36,9; l. elast. (3.1); ½-2-5-1¼-3-15-¾"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 8,
+     "field": 10,
+     "text": "Wrocław, 13.09.26 (III) Nagroda Lotto. 19000 zł. Akurat 60, Dacinni 54, Mr Nunek 62, Tomiris 61½, Freccetta 52, Havier 52, Claycastle 59 , Tequila Shot 61 (S. Abaev), Dream Big 52 - Zwolniony z dyspozycji sędziego startera. 1600-1’39,7; l. elast. (3.1); 1¼-1¼-nos-1¾-¾-8-5"
+    },
+    {
+     "date": "2026-07-05",
+     "track": "Warszawa",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 11,
+     "field": 12,
+     "text": "Warszawa, 05.07.26 (II) 22000 zł. Chet's Fancy 57, Fa Mulan 59, Watching 58, Ranevskaya 58, Umberto 60, Gelenda 59, Johnny Double 57, Vi Et Armis 57, Hugo De Boss 58, Domindar 57, Tequila Shot 59 (A. Kardanov), Kizil 61 . 2000-2’04; l. elast. (3.1); szy.-½-1-1¼-¾-1½-3½-1¼-5½-5-11"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 5,
+   "horse": "Kizil",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(IRE) ogier, kaszt., 4l.",
+   "stars": 3,
+   "trainer": "O. Szarłat",
+   "jockey": "A. Kardanov",
+   "weight": 65.5,
+   "n_starts": 12,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 12,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 2,
+     "field": 9,
+     "text": "Wrocław, 04.10.26 (III) Gonitwa O Puchar Prędkości Moico. 19000 zł. Rysiek 55, Kizil 60 (S. Urmatbek Uulu), Isera 55 , Claycastle 56 , Umań 60½ , Tequila Shot 59 , Igraszka 52 , Targoszyn 52. 2400-2’36,9; l. elast. (3.1); ½-2-5-1¼-3-15-¾"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Praga (CZE)",
+     "category": "II",
+     "discipline": "flat",
+     "distance": 1800,
+     "pos": 10,
+     "field": 11,
+     "text": "Praga (CZE), 06.09.26 (II) 135.000 Kč. Kaleomiya 61, Bella Ria 54, Parigi 62½, Like Magic 63, Culihrach 56, River Dawn 53, Entropia 58, Decorated Fighter 59½, Minor 58, Kizil 55½ (S. Urmatbek Uulu). 1800- (3,6); 3-1¼-½-1½-2-½-1¼-12-4½"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2200,
+     "pos": 1,
+     "field": 8,
+     "text": "Wrocław, 09.08.26 (III) Nagroda Lotto. 19000 zł. Kizil 55½ (S. Urmatbek Uulu), Freccetta 52, Claycastle 58½ , Kakao Blue 52, Pankration 58, Akurat 56½, Rysiek 52. 2200-2’18,4; l. elast. (2.7); 3-łeb-szy.-łeb-9-1¾"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 6,
+   "horse": "Bella Nina",
+   "finish_pos": 9.0,
+   "status": "ran",
+   "info": "(IRE) klacz, gn., 3l.",
+   "stars": 5,
+   "trainer": "Ł. Such",
+   "jockey": "K. Mazur",
+   "weight": 59.5,
+   "n_starts": 10,
+   "days_since_last": 25.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-17",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 4,
+     "field": 8,
+     "text": "Warszawa, 17.10.26 (IV) 16000 zł. Luna Rae 60, Fortis 58, Mavr 62, Bella Nina 58 (K. Dogdurbek Uulu), Korynt 58, Invencja 60, Hazard 62, Sonadoor 58. 1600-1’42; elast. (4.0); 4½-2½-kr. łeb-2-¾-1¼-12"
+    },
+    {
+     "date": "2026-09-26",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1800,
+     "pos": 5,
+     "field": 12,
+     "text": "Warszawa, 26.09.26 (III) 19000 zł. Tyndareos 59, California Start 53, Starred 59, Bear Dancer 59, Bella Nina 57 (K. Grzybowski), Nympha 57, Fortis Puella 59, Miss Sofii 56, Enjoy Your Dream 57, Cecylia 59, Piorun 57 - koń zwolniony z dyspozycji sędziego startera. 1800-1’55,3; elast. (4.0); 1½-łeb-1-szy.-szy.-1¼-1¾-6-3½"
+    },
+    {
+     "date": "2026-08-30",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 1,
+     "field": 9,
+     "text": "Warszawa, 30.08.26 (IV) Women Power Series (5). 16000 zł. Bella Nina 57 (K. Kamińska), Nouki 53, Autobiografia 54½, Madeira 53, Thulio 55, Smokey Jam 57, Tanweh 57, Don Clavius 56. 1600-1’43,2; elast. (3.8); 3½-¾-¾-7-nos-9-12"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 7,
+   "horse": "Umnieczyuciebie",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(POL) klacz, kaszt., 3l.",
+   "stars": 3,
+   "trainer": "M. Borkowski",
+   "jockey": "S. Nikles",
+   "weight": 54.0,
+   "n_starts": 13,
+   "days_since_last": 25.0,
+   "form": [
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-17",
+     "track": "Warszawa",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 1800,
+     "pos": 10,
+     "field": 12,
+     "text": "Warszawa, 17.10.26 (III) Gonitwa Uczniowska (16). 19000 zł. Golden Blaze 55, Hugo De Boss 59, Rue Boutebrie 57, Johnny Double 59, Freccetta 59, Marley 57 , Gaston Great 60, Mr Nunek 59, Nympha 56, Umnieczyuciebie 56 (K. Suleymanova), Belarda 58. 1800-1’57,1; elast. (4.0); ½-½-szy.-szy.-¾-3-4½-łeb-kr. łeb-½"
+    },
+    {
+     "date": "2026-09-26",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1600,
+     "pos": 9,
+     "field": 16,
+     "text": "Warszawa, 26.09.26 (IV) 16000 zł. Turandot 60½, Stellarbite 59½, Korynt 61, Gro 60½, Special Moment 61½, Milson 62, Madeira 57, Rue Gracieuse 61½, Umnieczyuciebie 59½ (K. Suleymanova), Feline 51½, Sansara Rym 57, Assemble The Army 57½, De Tale 50½, Black Again 57½, Gryffin Dor 57. 1600-1’42,7; elast. (4.0); ½-1-½-½-łeb-3½-1¾-½-łeb-½-2½-1¼-2½-¾"
+    },
+    {
+     "date": "2026-08-29",
+     "track": "Warszawa",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 2000,
+     "pos": 5,
+     "field": 8,
+     "text": "Warszawa, 29.08.26 (IV) 16000 zł. Touchdown 58½, Special Moment 59½, Pure Fiction 62, Quick As Thunder 58½, Umnieczyuciebie 59½ (K. Suleymanova), Mary Marvel 57½, Moonchant 58½, Avenue Beaucourt 61. 2000-2’13; elast. (3.9); 2½-¾-2½-¾-3-1¾-1½"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 8,
+   "horse": "Igraszka",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(POL) klacz, gn., 8l.",
+   "stars": 3,
+   "trainer": "P. Pałczyński",
+   "jockey": "A. Turgaev",
+   "weight": 54.0,
+   "n_starts": 6,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 7,
+     "discipline": "flat"
+    },
+    {
+     "pos": 10,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 10,
+     "field": 14,
+     "text": "Wrocław, 18.10.26 (IV) Nagroda Portu Lotniczego Wrocław. 16000 zł. Stavraetos 60, Vi Et Armis 58, Pure Fiction 57, Sunny Side 54, Black Flash 58, Milson 56, Szansonistka 55, Tornero 56, Drivt 60, Igraszka 57 (A. Burakiewicz), Chiron 58, Daisy Dream 58, D artagnan 55 - Zwolniony z dyspozycji sędziego startera. 1907-2’03,9; l. elast. (3.2); 1¾-łeb-½-¾-1¾-3-12-1¼-1¼-4½-13"
+    },
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 7,
+     "field": 9,
+     "text": "Wrocław, 04.10.26 (III) Gonitwa O Puchar Prędkości Moico. 19000 zł. Rysiek 55, Kizil 60 , Isera 55 , Claycastle 56 , Umań 60½ , Tequila Shot 59 , Igraszka 52 (A. Dąbrowska), Targoszyn 52. 2400-2’36,9; l. elast. (3.1); ½-2-5-1¼-3-15-¾"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 3200,
+     "pos": 3,
+     "field": 7,
+     "text": "Wrocław, 06.09.26 (III) Nagroda Mg Nawrot Bielany Wrocławskie. 21000 zł. Lotterbov 66, Bonnie Benett 58, Igraszka 61 (M. Novák mł.), Umań 64 , Salleto 60, Romantic Tale 62. 3200-3’44,4; l. elast. (3.1); 20-szy.-8-5-¾"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 9,
+   "horse": "Isera",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(IRE) klacz, gn., 3l.",
+   "stars": 5,
+   "trainer": "Ł. Such",
+   "jockey": "B. Kalysbek Uulu",
+   "weight": 59.5,
+   "n_starts": 10,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 8,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 6,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 3,
+     "field": 9,
+     "text": "Wrocław, 04.10.26 (III) Gonitwa O Puchar Prędkości Moico. 19000 zł. Rysiek 55, Kizil 60 , Isera 55 (K. Dogdurbek Uulu), Claycastle 56 , Umań 60½ , Tequila Shot 59 , Igraszka 52 , Targoszyn 52. 2400-2’36,9; l. elast. (3.1); ½-2-5-1¼-3-15-¾"
+    },
+    {
+     "date": "2026-09-13",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 1,
+     "field": 8,
+     "text": "Wrocław, 13.09.26 (IV) 16000 zł. Isera 58 (K. Grzybowski), Irish Kiss 52 , Rysiek 58, Atlantic Diamond 59½, Milson 61, Maynard 60½, Targoszyn 52. 1907-2’01,6; l. elast. (3.1); 1-¾-9-3½-7-11"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 1907,
+     "pos": 1,
+     "field": 12,
+     "text": "Wrocław, 09.08.26 (IV) 16000 zł. Isera 53 (K. Kamińska), Sunny Side 58, Milson 55, Touchdown 56, Igraszka 58 , Totus Kr 54, Szansonistka 58, Karakal 56, Antybiotyk 58, Notabar 57, Suprim 55. 1907-1’58,6; l. elast. (2.7); 1½-1¼-szy.-1¼-7-szy.-7-16-4-24"
+    }
+   ]
+  },
+  {
+   "race_no": 7,
+   "number": 10,
+   "horse": "Umań",
+   "finish_pos": 6.0,
+   "status": "ran",
+   "info": "(POL) ogier, c. gn., 4l.",
+   "stars": 4,
+   "trainer": "M. Borkowski",
+   "jockey": "K. Dogdurbek Uulu",
+   "weight": 62.0,
+   "n_starts": 13,
+   "days_since_last": 38.0,
+   "form": [
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 3,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 2,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-04",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 5,
+     "field": 9,
+     "text": "Wrocław, 04.10.26 (III) Gonitwa O Puchar Prędkości Moico. 19000 zł. Rysiek 55, Kizil 60 , Isera 55 , Claycastle 56 , Umań 60½ (S. Abaev), Tequila Shot 59 , Igraszka 52 , Targoszyn 52. 2400-2’36,9; l. elast. (3.1); ½-2-5-1¼-3-15-¾"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 3200,
+     "pos": 4,
+     "field": 7,
+     "text": "Wrocław, 06.09.26 (III) Nagroda Mg Nawrot Bielany Wrocławskie. 21000 zł. Lotterbov 66, Bonnie Benett 58, Igraszka 61 , Umań 64 (A. Kardanov), Salleto 60, Romantic Tale 62. 3200-3’44,4; l. elast. (3.1); 30-szy.-8-5-¾"
+    },
+    {
+     "date": "2026-05-24",
+     "track": "Wrocław",
+     "category": "III",
+     "discipline": "flat",
+     "distance": 2400,
+     "pos": 1,
+     "field": 7,
+     "text": "Wrocław, 24.05.26 (III) Nagroda Lotto. 19000 zł. Umań 58½ (A. Kardanov), Miss Equus 52, Królowa Kinga 52, High Hope 54, Dżersejka 52, Tornero 54- dyskwalifikacja.. 2400-2’34,1; elast. (3.3); szy.-1¼-szy.-15-3½"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 1,
+   "horse": "Reggaeton",
+   "finish_pos": 1.0,
+   "status": "ran",
+   "info": "(CZE) wałach, gn., 8l.",
+   "stars": 5,
+   "trainer": "H. Voršilková (CZE)",
+   "jockey": "Pe. Tůma",
+   "weight": 73.0,
+   "n_starts": 11,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3400,
+     "pos": 1,
+     "field": 6,
+     "text": "Wrocław, 18.10.26 (stipl) Gonitwa Masiniego - Nagroda Operatora Zakładów Wzajemnych Traf – Zakłady Wzajemne Sp. Z O.o. 36000 zł. Reggaeton 71 (P. Tuma), Jadmir 71Ramuntcho 69 , Ekwador 68 , Karak 67, Smichoff 69. 3400-4’09,2; l. elast. (3.0); 5-1¼-16-6-7-11"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 5000,
+     "pos": 2,
+     "field": 5,
+     "text": "Wrocław, 06.09.26 (stipl) Lotto Wielka Wrocławska Nagroda Prezydenta Wrocławia (Listed). 200000 zł. Molly Power 69, Reggaeton 69 (P. Tuma),, Hibernian 69, Jadmir 69 . 5000-6’11,2; l. elast. (3.0); 1¼-1¼-8"
+    },
+    {
+     "date": "2026-06-04",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4600,
+     "pos": 2,
+     "field": 10,
+     "text": "Wrocław, 04.06.26 (stipl) Nagroda Wrocławska Trial. 18000 zł. Jadmir 68 , Reggaeton 70 (Jeździec pomylił trasę, koń nie ukończył gonitwy; L. Matusky), Master Westminster 68 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Westminster Grey 67 - Jeździec pomylił trasę, koń nie ukończył gonitwy, Go Canada 68 - Jeździec pomylił trasę, koń nie ukończył gonitwy, Its Highest 69 - Upadek jeźdźca, Ekwador 67 - Upadek konia i jeźdźca, Isyndur 66 - Jeździec pomylił trasę, koń nie ukończył gonitwy. 4600-6’43,5; l. elast. (2.7);"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 2,
+   "horse": "Quick Nelson",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(IRE) wałach, gn., 6l.",
+   "stars": 3,
+   "trainer": "Z. Seménka (CZE)",
+   "jockey": "M. Novák mł.",
+   "weight": 67.0,
+   "n_starts": 8,
+   "days_since_last": 12.0,
+   "form": [
+    {
+     "pos": 7,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-30",
+     "track": "Merano (ITA)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3800,
+     "pos": 6,
+     "field": 9,
+     "text": "Merano (ITA), 30.10.26 (stipl) 19 000 €. Urugano 66½, Lockbatan Thom 66½, Lino Du Chenet 66½, Mauricius 66, Jardin D’Arthel 66½, Quick Nelson 66½ (J. Odlozil), Madrilene 69, Koppa 66½-koń nie ukończył gonitwy-upadek konia z jeźdźcem. 3800-4’52,20; 2-daleko-4½-11-2¾-1¼"
+    },
+    {
+     "date": "2026-09-05",
+     "track": "Pardubice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3300,
+     "pos": null,
+     "field": 7,
+     "text": "Pardubice (CZE), 05.09.26 (stipl) 75 000 Kc. Felix Malpic 71½, Koppa 68, Paris Of Tai Chi 63½, Miles 63, Kumbaya 66, Quick Nelson 68 (koń nie ukończył gonitwy-jeźdźiec spadł; M. Stromsky). 3300-4’14,93; (3.6); 3¼-dal.-dal.-dal."
+    },
+    {
+     "date": "2025-08-10",
+     "track": "Merano (ITA)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3550,
+     "pos": 1,
+     "field": 8,
+     "text": "Merano (ITA), 10.08.25 (stipl) 18 000 €. Quick Nelson 70½ (M. Stromsky), Vesuvio 68, Mythos 71½, Lirak 66, Prestino 65-koń nie ukończył gonitwy-zatrzymany, Urugano 66½-koń nie ukończył gonitwy-upadek konia z jeźdźcem, Your Dream 66-koń nie ukończył gonitwy-upadek konia z jeźdźcem. 3550-4’45,40; (nm);1½-7-dal."
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 3,
+   "horse": "Eagle Eyed Tom",
+   "finish_pos": 7.0,
+   "status": "ran",
+   "info": "(GB) wałach, gn., 6l.",
+   "stars": 3,
+   "trainer": "Pa. Tuma (CZE)",
+   "jockey": "A. N. Sassoli",
+   "weight": 67.0,
+   "n_starts": 7,
+   "days_since_last": 19.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 10,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 7,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-23",
+     "track": "Merano (ITA)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3800,
+     "pos": 6,
+     "field": 10,
+     "text": "Merano (ITA), 23.10.26 (stipl) 15 000 €. Urugano 72½, Sopran Meneghino 73, Lady In The Lake 66½, Saint Patrice 67½, Waltzor 63, Eagle Eyed Tom 63 (A.N.Sassoli), Mazinga 69½, Cheeky Blimey 67½, Planting 63-koń nie ukończył gonitwy-upadek konia. 3800-5’05,50. 4½-4½-2½-2¼-4½-szyja-¾"
+    },
+    {
+     "date": "2026-09-28",
+     "track": "Lysa nad Labem (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3500,
+     "pos": 1,
+     "field": 9,
+     "text": "Lysa nad Labem (CZE), 28.09.26 (stipl) 40 000 Kc. Eagle Eyed Tom 63 (A.N.Sassoli), Koppa 70½, Miles 68, Excuse Hill 65, Ho My God 68, Siorac 63-koń nie ukończył gonitwy-jeździec spadł , Tachy 70-koń nie ukończył gonitwy-zatrzymany, Win King 64½- koń nie ukończył gonitwy-jeździec spadł. 3500-4’18,45"
+    },
+    {
+     "date": "2026-07-26",
+     "track": "Merano (ITA)",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3300,
+     "pos": 7,
+     "field": 9,
+     "text": "Merano (ITA), 26.07.26 (płoty) 13 000 €. Ivo 69½, Night Stalker 68, Darkalone 67, Secret Boss 68, Cheeky Blimey 67, Lady Recorder 67, Eagle Eyed Tom 67 (J. Faltejsek), Alazena 64. 3300-4’09,20; 9-2½-¾-8-szyja-12-7"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 4,
+   "horse": "Lianel",
+   "finish_pos": 4.0,
+   "status": "ran",
+   "info": "(GB) wałach, gn., 11l.",
+   "stars": 4,
+   "trainer": "V. Lempochnerová (CZE)",
+   "jockey": "J. Bartoš",
+   "weight": 68.0,
+   "n_starts": 10,
+   "days_since_last": 60.0,
+   "form": [
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 7,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-09-12",
+     "track": "Slusovice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4800,
+     "pos": 5,
+     "field": 12,
+     "text": "Slusovice (CZE), 12.09.26 (stipl) 165 000 Kc. Salivano 68½, Pacesetter 68, Jacobellis 68½, Le Lison 68½, Lianel 68½ (J. Bartos), Arctic Gale 68, Kilvinoge 68, Wilantos 68, Severanka 68, Landmark 68-koń nie ukończył gonitwy-jeździec spadł, Poirot 68½-pozostał na starcie. 4800-6’04,48; 6-3-1-2¾-13-łeb-11-1¼"
+    },
+    {
+     "date": "2026-08-01",
+     "track": "Pardubice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4000,
+     "pos": 4,
+     "field": 14,
+     "text": "Pardubice (CZE), 01.08.26 (stipl) 110 000 Kc. Impas 70½, White Wood 67, Sunset 67, Lianel 67 (J. Bartos), Ganibet 68, Bilbo DAssault 65½, Korfu 67, Flamingo Moon 63, Gorgione 63, Kap Ocean 68-koń nie ukończył gonitwy-jeździec spadł, Chittussi 70½-koń nie ukończył gonitwy-zatrzymany, Popinjay 70-koń nie ukończył gonitwy-upadek konia z jeźdźcem, Master Westminster 71- koń nie ukończył gonitwy-jeździec spadł. 4000-4’51,68; 6-4-3½-4¼-1¾-3¼-dal.-8"
+    },
+    {
+     "date": "2026-05-01",
+     "track": "Lysa nad Labą (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4200,
+     "pos": 2,
+     "field": 6,
+     "text": "Lysa nad Labą (CZE) 01.05.26 (stipl), 165 000 Kc. George Of Beaumont 68½, Lianel 68½ (J. Bartos), Giorgione 68, Stormmy 68½, Yank 68½. 4200-5’51,39; (3.7); nos-3½-1½-6"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 5,
+   "horse": "You Just Rock",
+   "finish_pos": null,
+   "status": "dnf",
+   "info": "(GB) wałach, kaszt., 6l.",
+   "stars": 3,
+   "trainer": "P. Poles (CZE)",
+   "jockey": "M. Novák",
+   "weight": 68.0,
+   "n_starts": 6,
+   "days_since_last": 11.0,
+   "form": [
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-31",
+     "track": "Pardubice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4300,
+     "pos": 4,
+     "field": 11,
+     "text": "Pardubice (CZE), 31.10.26 (stipl) 110 000 Kc. French Chardonnay 65½, Dolla Milan 66½, Kap Ocean 72, You Just Rock 68 (M. Novak), Workhann 70½, Lovely Lena 68, Forman 69, Miles 69, Mandinko 68-koń nie ukończył gonitwy-zatrzymany, Just Angel 66½-koń nie ukończył gonitwy-zatrzymany. 4300-5’36,02; (3.6); ¾-3½-4¼-3¾-18-6-2¼"
+    },
+    {
+     "date": "2026-06-20",
+     "track": "Pardubice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3300,
+     "pos": null,
+     "field": 19,
+     "text": "Pardubice (CZE), 20.06.26 (stipl) Cena společnosti Vodovody a kanalizace Pardubice 75000 kč. Thiry Time 69, Flamingo Moon 66½, Magnetyt 65, Kmotr 70, Wilantos 71, Biofort 70, Win King 63, Smichoff 71, Dancing Light 67- koń nie ukończył gonitwy-upadek jeźdźca, Cassydor 63- koń nie ukończył gonitwy-upadek jeźdźca, Fly Ahead 69- koń nie ukończył gonitwy-zatrzymany, Sunset 67½- koń nie ukończył gonitwy-wyłamał, Je Suis Sans Peur 63½- koń nie ukończył gonitwy-wyłamał, You Just Rock 67½ (koń nie ukończył gonitwy- upadek jeźdźca; M. Novak), Cmarka 67- koń nie ukończył gonitwy-zatrzymany, Norridor 63- koń nie ukończył gonitwy-zatrzymany, Avestan 63- koń nie ukończył gonitwy- upadek jeźdźca, Keep On Jumping 67½- koń nie ukończył gonitwy-wyłamał. 3300-4’05,5; 2-4¼-4-4¾-nos-5-¾"
+    },
+    {
+     "date": "2026-05-23",
+     "track": "Pardubice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3350,
+     "pos": 6,
+     "field": 12,
+     "text": "Pardubice (CZE), 23.05.26 (stipl) 75 000 Kc. Perry Owens 68, Smichoff 71, Kubera 69, Francinette 66, Kmotr 68, You Just Rock 68 (D. Baranova), Avestan 68, Dancing Light 68- koń nie ukończył gonitwy-upadek jeźdźca, Lady Faro 64- koń nie ukończył gonitwy-zatrzymany, Biofort 64-koń nie ukończył gonitwy-upadek konia z jeźdźcem, Cawal 69- koń nie ukończył gonitwy-zatrzymany. 3350-4’23,79; (3.4); 1½-4½-szyja-½-10-12"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 6,
+   "horse": "Jour De Tonerre",
+   "finish_pos": 6.0,
+   "status": "ran",
+   "info": "(FR) wałach, gn., 7l.",
+   "stars": 3,
+   "trainer": "V. Lempochnerová (CZE)",
+   "jockey": "J. Odložil",
+   "weight": 68.0,
+   "n_starts": 10,
+   "days_since_last": 14.0,
+   "form": [
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-28",
+     "track": "Slusovice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 5200,
+     "pos": 5,
+     "field": 10,
+     "text": "Slusovice (CZE), 28.10.26 (stipl) 235 000 Kc. Jacobellis 71, Bilbo DAssault 70, Salivano 70, Korfu 70, Jour De Tonerre 69 (M. Novak ml), Kofila 68, Turion 70-koń nie ukończył gonitwy-upadek konia z jeźdźcem, Suroit 70-koń nie ukończył gonitwy-jeździec spadł, Pacesetter 70-koń nie ukończył gonitwy-jeździec spadł. 5200-6’54,00; 3¾-1¾-4½-10-dal."
+    },
+    {
+     "date": "2026-09-28",
+     "track": "Lysa nad Labą (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4200,
+     "pos": 3,
+     "field": 6,
+     "text": "Lysa nad Labą (CZE) 28.09.26 (stipl), 65 000 Kc. Hidden Girl 65 , Champagne Blue 68, Jour De Tonerre 70 (M. Novak mł.), Little Larose 68, Kofila 63. 4200-5’25,37; (3.9); 2¾-3-2¼-dal."
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 4200,
+     "pos": 5,
+     "field": 6,
+     "text": "Wrocław 06.09.26 (płoty) Wielka Partynicka Nagroda DP World 100 000 zł. Boitdanssonblanc 69, Mauricius 69, Doram 69, Darbujan 69, Jour De Tonerre 69 (J. Bartos). 4200-4’53,90; l. elast (2.9); 6-1½-9-1½-19"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 7,
+   "horse": "Hidden Girl",
+   "finish_pos": 8.0,
+   "status": "ran",
+   "info": "(FR) klacz, kaszt., 5l.",
+   "stars": 3,
+   "trainer": "Pa. Tuma (CZE)",
+   "jockey": "T. Polesná",
+   "weight": 66.0,
+   "n_starts": 9,
+   "days_since_last": 14.0,
+   "form": [
+    {
+     "pos": 2,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 6,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-28",
+     "track": "Slusovice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4200,
+     "pos": 6,
+     "field": 10,
+     "text": "Slusovice (CZE) 28.10.26 (stipl) 100 000 Kc. Le Lison 68½, Paradise Rose 68, Nic Absolu 67, Champagne Blue 69½, Mercator 67, Hidden Girl 67½ (J. Faltejsek), Gordana 68, Rennar 69½-koń nie ukończył gonitwy-zatrzymany, Mr Roman 69½-koń nie ukończył gonitwy-jeździec spadł. 4200-4’55,24; (3.5); 1-1¾-4½-1¼-½-dal."
+    },
+    {
+     "date": "2026-09-28",
+     "track": "Lysa nad Labą (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4200,
+     "pos": 1,
+     "field": 6,
+     "text": "Lysa nad Labą (CZE) 28.09.26 (stipl), 65 000 Kc. Hidden Girl 65 (T. Polesna), Champagne Blue 68, Jour De Tonerre 70 , Little Larose 68, Kofila 63. 4200-5’25,37; (3.9); 2¾-3-2¼-dal."
+    },
+    {
+     "date": "2026-05-01",
+     "track": "Lysa nad Labą (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3500,
+     "pos": 2,
+     "field": 5,
+     "text": "Lysa nad Labą (CZE) 01.05.26 (stipl), 40 000 Kc. Dolla Milan 63, Hidden Girl 68½ (T. Polesna), Lad Of Rain 64, Lef 69½. 3500-4’21,52; (3.7); 10-6-¾"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 8,
+   "horse": "Jadmir",
+   "finish_pos": 3.0,
+   "status": "ran",
+   "info": "(FR) wałach, s., 7l.",
+   "stars": 4,
+   "trainer": "P. Pałczyński",
+   "jockey": "P. Pałczyński",
+   "weight": 71.0,
+   "n_starts": 10,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 7,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3400,
+     "pos": 2,
+     "field": 8,
+     "text": "Wrocław, 18.10.26 (stipl) Gonitwa Masiniego - Nagroda Operatora Zakładów Wzajemnych Traf – Zakłady Wzajemne Sp. Z O.o. 36000 zł. Reggaeton 71 , Jadmir 71 (P. Pałczyński), Go Canada 68, Ramuntcho 69 , Ekwador 68 , Karak 67, Smichoff 69. 3400-4’09,2; l. elast. (3.0); 5-1¼-16-6-7-11"
+    },
+    {
+     "date": "2026-09-06",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 5000,
+     "pos": 4,
+     "field": 5,
+     "text": "Wrocław, 06.09.26 (stipl) Lotto Wielka Wrocławska Nagroda Prezydenta Wrocławia (Listed). 200000 zł. Molly Power 69, Reggaeton 69 , Hibernian 69, Jadmir 69 (P. Pałczyński). 5000-6’11,2; l. elast. (3.0); 1¼-1¼-8"
+    },
+    {
+     "date": "2026-06-04",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4600,
+     "pos": 1,
+     "field": 10,
+     "text": "Wrocław, 04.06.26 (stipl) Nagroda Wrocławska Trial. 18000 zł. Jadmir 68 (M. Novák mł.), Reggaeton 70 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Master Westminster 68 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Westminster Grey 67 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Go Canada 68 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Its Highest 69 - Upadek jeźdźca, Ekwador 67 - Upadek konia i jeźdźca, Isyndur 66 - Jeździec pomylił trasę, koń nie ukończył gonitwy. 4600-6’43,5; l. elast. (2.7);"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 9,
+   "horse": "Charleston Charlie",
+   "finish_pos": 9.0,
+   "status": "ran",
+   "info": "(IRE) wałach, c. gn., 8l.",
+   "stars": 2,
+   "trainer": "L. Kvapilová (CZE)",
+   "jockey": "M. Kvapil",
+   "weight": 67.0,
+   "n_starts": 12,
+   "days_since_last": 11.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 8,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 11,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 8,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 5,
+     "discipline": "flat"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 9,
+     "discipline": "flat"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-31",
+     "track": "Pardubice (CZE)",
+     "category": "IV",
+     "discipline": "flat",
+     "distance": 3200,
+     "pos": 9,
+     "field": 13,
+     "text": "Pardubice (CZE), 31.10.26 (IV) 60 000 Kc. Didi 70, Dandrope 65, Varimingo 63½, Fanfal La Tulipe 68½, Red 66½, No Risk 64, Win King 61½, Conspirationist 65, Charleston Charlie 64 (L. Kvapilova), Cassydor 64, Caesar 66, Nowan 65. 3200-3’51,77; (3.8); 1¼-4½-3-2¾-6-6-19-14-6-1¾-dal."
+    },
+    {
+     "date": "2026-05-23",
+     "track": "Pardubice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4500,
+     "pos": 4,
+     "field": 8,
+     "text": "Pardubice (CZE), 23.05.26 (stipl), 110 000 Kc. Irreverencieux 68, Averis 71½, Arctic Gale 68, Charleston Charlie 64 (am. M. Kvapil), Nox 67-koń nie ukończył gonitwy-zatrzymany, Lombo Sacre 68-koń nie ukończył gonitwy-upadek konia z jeźdźcem, Landmark 64-Koń nie ukończył gonitwy-jeździec spadł. 4500-5’57,41; (3.4); szyja-12-dal."
+    },
+    {
+     "date": "2026-05-08",
+     "track": "Pardubice (CZE)",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3300,
+     "pos": 4,
+     "field": 6,
+     "text": "Pardubice (CZE), 08.05.26 (stipl), 45 000 Kc. Je Suis Sans Peur 67, Win King 70, Moliero 69½, Charleston Charlie 67 (am. M. Kvapil), Serena Chope 67. 3300-4’22,51; (3.0); 2¾-3½-2¾-6"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 10,
+   "horse": "Ekwador",
+   "finish_pos": 5.0,
+   "status": "ran",
+   "info": "(FR) wałach, gn., 6l.",
+   "stars": 2,
+   "trainer": "M. Borkowski",
+   "jockey": "G. Volpe",
+   "weight": 67.0,
+   "n_starts": 5,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 3,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 5,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": 5,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3400,
+     "pos": 5,
+     "field": 9,
+     "text": "Wrocław 18.10.26 (stipl) Nagroda Masiniego 36000 zł. Reggaeton 71 , Jadmir 71 , Go Canada 68, Ramuntcho 69 , Ekwador 68 , Karak 67, Smichoff 69, Marechal Desjy 70-koń nie ukończył gonitwy-zatrzymany. 3400-4’09,2; l.elast. (3.0); 5-1¼-16-6-7-11"
+    },
+    {
+     "date": "2026-08-09",
+     "track": "Wrocław",
+     "category": "płoty",
+     "discipline": "hurdle",
+     "distance": 3600,
+     "pos": 5,
+     "field": 8,
+     "text": "Wrocław 09.08.26 (płoty) 28000 zł. Pianistka 66, Rontmartre 67, Poirot 69, Sigismundus Rex 69, Ekwador 69 (A.N.Sassoli), Tabasko 69, Fast Devil 69-koń pozostał na starcie. 3600-4’15,4; szyja-4½-1¼-9-14"
+    },
+    {
+     "date": "2026-06-04",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 4600,
+     "pos": 7,
+     "field": 10,
+     "text": "Wrocław, 04.06.26 (stipl) Nagroda Wrocławska Trial. 18000 zł. Jadmir 68 , Reggaeton 70 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Master Westminster 68 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Westminster Grey 67 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Go Canada 68 - Jeździec pomylił trasę, koń nie ukończył gonitwy., Its Highest 69 - Upadek jeźdźca, Ekwador 67 (Upadek konia i jeźdźca; Pe. Tůma), Isyndur 66 - Jeździec pomylił trasę, koń nie ukończył gonitwy. 4600-6’43,5; l. elast. (2.7);"
+    }
+   ]
+  },
+  {
+   "race_no": 8,
+   "number": 11,
+   "horse": "Ramuntcho",
+   "finish_pos": 2.0,
+   "status": "ran",
+   "info": "(FR) wałach, kaszt., 7l.",
+   "stars": 4,
+   "trainer": "J. Vána mł. (CZE)",
+   "jockey": "O. Velek",
+   "weight": 68.0,
+   "n_starts": 8,
+   "days_since_last": 24.0,
+   "form": [
+    {
+     "pos": 6,
+     "discipline": "hurdle"
+    },
+    {
+     "pos": null,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 1,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 4,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    },
+    {
+     "pos": 2,
+     "discipline": "steeplechase"
+    }
+   ],
+   "past_races": [
+    {
+     "date": "2026-10-18",
+     "track": "Wrocław",
+     "category": "stipl",
+     "discipline": "steeplechase",
+     "distance": 3400,
+     "pos": 4,
+     "field": 8,
+     "text": "Wrocław, 18.10.26 (stipl) Gonitwa Masiniego - Nagroda Operatora Zakładów Wzajemnych Traf – Zakłady Wzajemne Sp. Z O.o. 36000 zł. Reggaeton 71 , Jadmir 71 , Go Canada 68, Ramuntcho 69 (O. Velek), Ekwador 68 , Karak 67, Smichoff 69. 3400-4’09,2; l. elast. (3.0); 5-1¼-16-6-7-11"
+    }
+   ]
+  }
+ ]
+}

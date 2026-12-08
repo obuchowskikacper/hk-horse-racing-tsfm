@@ -1,0 +1,83 @@
+{
+  "hidden": 64,
+  "context": 16,
+  "epochs": 13,
+  "best_val_mse": 0.084,
+  "residual_sd_val": 0.2897,
+  "train_seconds": 13.1,
+  "n_params": 22721,
+  "hk_metrics": {
+    "val": {
+      "winner_hit": 0.2258,
+      "top3_hit": 0.5119,
+      "top3_overlap": 0.432,
+      "spearman": 0.3805,
+      "ndcg3": 0.4336,
+      "random_winner": 0.0838,
+      "races": 797
+    },
+    "test": {
+      "winner_hit": 0.192,
+      "top3_hit": 0.4827,
+      "top3_overlap": 0.4111,
+      "spearman": 0.3704,
+      "ndcg3": 0.3994,
+      "random_winner": 0.0815,
+      "races": 750
+    }
+  },
+  "log": [
+    {
+      "epoch": 1,
+      "val_mse": 0.08858
+    },
+    {
+      "epoch": 2,
+      "val_mse": 0.08694
+    },
+    {
+      "epoch": 3,
+      "val_mse": 0.08554
+    },
+    {
+      "epoch": 4,
+      "val_mse": 0.08621
+    },
+    {
+      "epoch": 5,
+      "val_mse": 0.08442
+    },
+    {
+      "epoch": 6,
+      "val_mse": 0.08442
+    },
+    {
+      "epoch": 7,
+      "val_mse": 0.08442
+    },
+    {
+      "epoch": 8,
+      "val_mse": 0.08521
+    },
+    {
+      "epoch": 9,
+      "val_mse": 0.084
+    },
+    {
+      "epoch": 10,
+      "val_mse": 0.08562
+    },
+    {
+      "epoch": 11,
+      "val_mse": 0.08401
+    },
+    {
+      "epoch": 12,
+      "val_mse": 0.08468
+    },
+    {
+      "epoch": 13,
+      "val_mse": 0.08433
+    }
+  ]
+}

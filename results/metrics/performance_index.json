@@ -1,0 +1,35 @@
+{
+  "fit_period": "<= 2024-08-31",
+  "n_fit_runs": 43733,
+  "resid_sd_mps": 0.2195,
+  "r2_train": 0.7305,
+  "par_speed_mps_by_course": {
+    "HV|TURF|1000": 17.353,
+    "HV|TURF|1200": 17.008,
+    "HV|TURF|1650": 16.352,
+    "HV|TURF|1800": 16.315,
+    "HV|TURF|2200": 15.944,
+    "ST|AWT|1200": 17.169,
+    "ST|AWT|1650": 16.519,
+    "ST|AWT|1800": 16.409,
+    "ST|TURF|1000": 17.463,
+    "ST|TURF|1200": 17.128,
+    "ST|TURF|1400": 16.904,
+    "ST|TURF|1600": 16.738,
+    "ST|TURF|1800": 16.58,
+    "ST|TURF|2000": 16.267,
+    "ST|TURF|2200": 16.129,
+    "ST|TURF|2400": 16.151
+  },
+  "going_effect_mps": {
+    "FAST": 0.3158,
+    "GOOD": 0.0862,
+    "GOOD TO FIRM": 0.1984,
+    "GOOD TO YIELDING": -0.1346,
+    "HEAVY": -0.2376,
+    "SOFT": -0.3537,
+    "WET FAST": 0.3538,
+    "WET SLOW": -0.0317,
+    "YIELDING": -0.1967
+  }
+}

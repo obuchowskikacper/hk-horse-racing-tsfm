@@ -1,0 +1,34 @@
+{
+  "horses": 4251,
+  "starts_per_horse_median": 12.0,
+  "starts_per_horse_p90": 32.0,
+  "pi_by_class": {
+    "Griffin Race": -0.52,
+    "Class 5": -0.413,
+    "Class 4 (Restricted)": -0.339,
+    "Class 4": -0.135,
+    "Class 3 (Restricted)": 0.144,
+    "Class 3": 0.282,
+    "Class 2": 0.726,
+    "Class 1": 1.025,
+    "4 Year Olds": 0.604,
+    "Group Three": 0.802,
+    "Group Two": 1.084,
+    "Group One": 0.861
+  },
+  "pi_autocorr": {
+    "lag1": 0.384,
+    "lag2": 0.34,
+    "lag3": 0.306,
+    "lag4": 0.285,
+    "lag5": 0.274,
+    "lag6": 0.251,
+    "lag7": 0.246,
+    "lag8": 0.231,
+    "lag9": 0.225,
+    "lag10": 0.22
+  },
+  "runs": 62914,
+  "races": 5174,
+  "field_size_mean": 12.159644375724778
+}

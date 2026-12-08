@@ -1,0 +1,17 @@
+{
+  "chronos2_ft_full": {
+    "mode": "lora",
+    "steps": 300,
+    "batch_size": 256,
+    "learning_rate": 5e-05,
+    "train_minutes": 28.7,
+    "checkpoint": "results/checkpoints/chronos2_lora_full/finetuned-ckpt",
+    "val_loss_by_step": {
+      "60": 0.1017,
+      "120": 0.09971,
+      "180": 0.0993,
+      "240": 0.09852,
+      "300": 0.0984
+    }
+  }
+}

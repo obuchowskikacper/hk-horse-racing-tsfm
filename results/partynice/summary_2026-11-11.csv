@@ -1,0 +1,9 @@
+race_no,race,discipline,distance,runners,winner,winner_stars,winner_model_rank,winner_p_win,model_pick,model_pick_pos,model_pick_p_win,model_hit,model_top3,stars_top,stars_hit,random_hit,model_spearman,stars_spearman
+1,Nagroda LOTTO,flat,1400,7,Kontradmirał,5,1,0.304,Kontradmirał,1,0.304,True,True,"Duke Eliott, Kontradmirał",0.5,0.143,0.393,0.698
+2,Nagroda Working Equitation Polska,hurdle,3000,8,Lady Beaumec,5,8,0.047,Kendars Shadow,7,0.19,False,False,"Miss Lucky, Lady Beaumec",0.5,0.125,-0.357,0.63
+3,Nagroda KOWR,flat,1600,5,Mandragora,5,4,0.179,Nastrój,3,0.28,False,True,"Nastrój, Mandragora",0.5,0.2,0.3,0.738
+4,Nagroda gen. Tadeusza Bora-Komorowskiego,hurdle,3400,10,Sigismundus Rex,5,1,0.176,Sigismundus Rex,1,0.176,True,True,"Rontmartre, Sigismundus Rex",0.5,0.1,0.136,0.235
+5,Nagroda Wyższej Szkółki Jazdy – Partynice,flat,1907,7,Sunny Side,4,3,0.178,Alihandro,4,0.217,False,False,Black Flash,0.0,0.143,0.536,0.655
+6,Nagroda Tadeusza Dachowskiego,steeplechase,3400,6,Jurorka,5,1,0.332,Jurorka,1,0.332,True,True,"Jurorka, Soft Man",0.5,0.167,0.943,0.956
+7,Nagroda Wrocławskiej Ligi Hobby Horse,flat,2400,10,Isera,5,1,0.187,Isera,1,0.187,True,True,"Bella Nina, Isera",0.5,0.1,0.103,0.083
+8,Nagroda Zamknięcia Sezonu,steeplechase,3800,11,Reggaeton,5,2,0.128,Ramuntcho,2,0.14,False,True,Reggaeton,1.0,0.091,0.847,0.707

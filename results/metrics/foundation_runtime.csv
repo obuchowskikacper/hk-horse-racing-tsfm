@@ -1,0 +1,8 @@
+model,n_forecasts,seconds,ms_per_forecast
+chronos2_history,8834,69.8,7.9
+chronos2_full,8834,887.7,100.48
+timesfm3_history,8834,106.3,12.03
+timesfm3_full,8834,1286.0,145.57
+timestral_history,8834,100.6,11.39
+timestral_full,8834,2060.2,233.21
+tirex2_history,8834,110.8,12.55
